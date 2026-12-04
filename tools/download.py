@@ -10,6 +10,7 @@ import shutil
 import ssl
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 from urllib.request import urlopen
@@ -36,9 +37,9 @@ def sources(url):
         # MassIVE's HTTPS endpoint uses the accession-relative path (no /v04/).
         _, _, dataset_path = parts.path.lstrip("/").partition("/")
         yield "https://massive.ucsd.edu/ProteoSAFe/DownloadResultFile?file=f." + quote(unquote(dataset_path))
-    yield url
     if parts.hostname == "ftp.pride.ebi.ac.uk":
         yield "https://g-a8b222.dd271.03c0.data.globus.org" + parts.path
+    yield url
 
 
 def transfer(url, stream):
@@ -91,8 +92,11 @@ def main():
             parser.error(f"unknown dataset {dataset!r}; choose from {', '.join(DATASETS)}")
     for dataset in dict.fromkeys(selected):
         with (ROOT / dataset / "runs.tsv").open(encoding="utf-8", newline="") as manifest:
-            for row in csv.DictReader(manifest, delimiter="\t"):
-                restore(dataset, row)
+            rows = list(csv.DictReader(manifest, delimiter="\t"))
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            futures = [pool.submit(restore, dataset, row) for row in rows]
+            for future in futures:
+                future.result()
         print(f"{dataset} ready", flush=True)
 
 

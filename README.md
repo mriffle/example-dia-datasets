@@ -87,7 +87,7 @@ python3 tools/check.py --protein-groups eclipse "$work_dir/search"
 
 ## Provenance and evidence
 
-- `runs.tsv` records the original filename, exact bytes, source URL, sample description, instrument model from the RAW, scan counts, duration, SHA-256 and the submitter's SHA-1 where available. The downloader tries HTTPS first, with a PRIDE HTTPS mirror or explicit FTPS for MassIVE as a fallback.
+- `runs.tsv` records the original filename, exact bytes, source URL, sample description, instrument model from the RAW, scan counts, duration, SHA-256 and the submitter's SHA-1 where available. The downloader uses up to three transfers at a time. It tries PRIDE’s Globus HTTPS mirror or MassIVE’s HTTPS service first, then falls back to the manifest URL with HTTPS for PRIDE or explicit FTPS for MassIVE.
 - `test.fasta` contains full-length positive protein sequences and two synthetic controls. `proteins.tsv` lists sequence sources, broader search evidence and the positive controls used in automation.
 - `validation/` holds the two DIA-NN Parquet reports, empirical library and Skyline export, logs, per-run counts, protein/peptide summaries, timing, FASTA hash and trials with smaller panels.
 - [Search coverage, accession links and selection decisions](research/README.md) explain how PRIDE and MassIVE candidates were ranked and why several smaller deposits did not qualify.

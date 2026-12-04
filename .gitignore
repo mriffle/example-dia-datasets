@@ -1,0 +1,5 @@
+*.[rR][aA][wW]
+/*/raw/
+/diann/
+__pycache__/
+.venv/

@@ -1,0 +1,258 @@
+
+DIA-NN 2.7.0 Academia  (Data-Independent Acquisition by Neural Networks)
+Compiled on Sep 15 2026 15:30:01
+Current date and time: Fri Dec  4 22:41:35 2026
+Logical CPU cores: 64
+Thread number set to 4
+A spectral library will be generated
+MBR enabled; .quant files will only be saved to disk during the first pass
+Precursor/protein x samples expression level matrices will be saved along with the main report
+Output will be filtered at 0.01 FDR
+DIA-NN will automatically optimise the mass accuracy for the first run of the experiment, use this mode for preliminary analyses only
+
+5 files will be processed
+[0:00] Loading spectral library /tmp/fixture-research/repeat/exploris-480/library.predicted.speclib
+[0:00] Library annotated with sequence database(s): /mnt/10TBdrive/home/mriffle/work/find-good-small-example-dia-test-sets/exploris-480/test.fasta
+[0:00] Spectral library loaded: 5 protein isoforms, 5 protein groups and 457 precursors in 233 elution groups (targets and decoys).
+[0:00] Loading protein annotations from FASTA /mnt/10TBdrive/home/mriffle/work/find-good-small-example-dia-test-sets/exploris-480/test.fasta
+[0:00] Annotating library proteins with information from the FASTA database
+[0:00] Gene names missing for some isoforms
+[0:00] Library contains 4 proteins, and 4 genes
+[0:00] Initialising library
+
+First pass: generating a spectral library from DIA data
+
+[0:00] File #1/5
+[0:00] Loading run /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R1.raw
+[0:00] Pre-processing...
+[0:00] 169 MS1 and 5062 MS2 scans in 57 (inferred) and 57 (encoded) cycles, 321 precursors in range
+[0:00] Calibrating with mass accuracies 24 (MS1), 20 (MS2)
+[0:01] RT window set to 0.24687
+[0:01] Peak width: 5.625
+[0:01] Scan window radius set to 12
+[0:01] Recommended MS1 mass accuracy setting: 26 ppm
+[0:01] Optimised mass accuracy: 14 ppm
+[0:01] Main search
+[0:01] Removing low confidence identifications
+[0:01] Removing interfering precursors
+[0:01] Too few confident identifications, neural networks will not be used
+[0:01] Number of IDs at 0.01 FDR: 33
+[0:01] Calculating protein q-values
+[0:01] Number of genes identified at 1% FDR: 3 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:01] Quantification
+[0:01] Quantification information saved to /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R1.raw.quant
+
+[0:01] File #2/5
+[0:01] Loading run /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R2.raw
+[0:01] Pre-processing...
+[0:02] 169 MS1 and 5053 MS2 scans in 57 (inferred) and 57 (encoded) cycles, 321 precursors in range
+[0:02] Calibrating with mass accuracies 30 (MS1), 20 (MS2)
+[0:02] RT window set to 0.311202
+[0:02] Recommended MS1 mass accuracy setting: 32 ppm
+[0:02] Main search
+[0:02] Removing low confidence identifications
+[0:02] Removing interfering precursors
+[0:02] Too few confident identifications, neural networks will not be used
+[0:02] Number of IDs at 0.01 FDR: 30
+[0:02] Calculating protein q-values
+[0:02] Number of genes identified at 1% FDR: 3 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:02] Quantification
+[0:02] Quantification information saved to /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R2.raw.quant
+
+[0:02] File #3/5
+[0:02] Loading run /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R3.raw
+[0:02] Pre-processing...
+[0:02] 169 MS1 and 5053 MS2 scans in 57 (inferred) and 57 (encoded) cycles, 321 precursors in range
+[0:02] Calibrating with mass accuracies 30 (MS1), 20 (MS2)
+[0:02] RT window set to 0.269125
+[0:02] Recommended MS1 mass accuracy setting: 31 ppm
+[0:02] Main search
+[0:03] Removing low confidence identifications
+[0:03] Removing interfering precursors
+[0:03] Too few confident identifications, neural networks will not be used
+[0:03] Number of IDs at 0.01 FDR: 27
+[0:03] Calculating protein q-values
+[0:03] Number of genes identified at 1% FDR: 3 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:03] Quantification
+[0:03] Quantification information saved to /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R3.raw.quant
+
+[0:03] File #4/5
+[0:03] Loading run /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R4.raw
+[0:03] Pre-processing...
+[0:03] 169 MS1 and 5052 MS2 scans in 57 (inferred) and 57 (encoded) cycles, 321 precursors in range
+[0:03] Calibrating with mass accuracies 30 (MS1), 20 (MS2)
+[0:03] RT window set to 0.381643
+[0:03] Recommended MS1 mass accuracy setting: 23 ppm
+[0:03] Main search
+[0:03] Removing low confidence identifications
+[0:03] Removing interfering precursors
+[0:03] Too few confident identifications, neural networks will not be used
+[0:03] Number of IDs at 0.01 FDR: 28
+[0:03] Calculating protein q-values
+[0:03] Number of genes identified at 1% FDR: 3 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:03] Quantification
+[0:03] Quantification information saved to /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R4.raw.quant
+
+[0:03] File #5/5
+[0:03] Loading run /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R5.raw
+[0:04] Pre-processing...
+[0:04] 169 MS1 and 5054 MS2 scans in 57 (inferred) and 57 (encoded) cycles, 321 precursors in range
+[0:04] Calibrating with mass accuracies 30 (MS1), 20 (MS2)
+[0:04] RT window set to 0.358897
+[0:04] Recommended MS1 mass accuracy setting: 20 ppm
+[0:04] Main search
+[0:04] Removing low confidence identifications
+[0:04] Removing interfering precursors
+[0:04] Too few confident identifications, neural networks will not be used
+[0:04] Number of IDs at 0.01 FDR: 27
+[0:04] Calculating protein q-values
+[0:04] Number of genes identified at 1% FDR: 3 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:04] Quantification
+[0:04] Quantification information saved to /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R5.raw.quant
+
+[0:04] Cross-run analysis
+[0:04] Reading quantification information: 5 files
+[0:04] Target precursors at 1% global q-value: 34
+[0:04] Quantifying peptides
+[0:04] Assembling protein groups
+[0:04] Quantifying proteins
+[0:04] Calculating q-values for protein and gene groups
+[0:04] Calculating global q-values for protein and gene groups
+[0:04] Protein groups with global q-value <= 0.01: 0
+[0:04] Protein-level normalisation will not be performed: only 0 confidently-detected proteins, at least 100 required
+[0:04] Compressed report saved to /tmp/fixture-research/repeat/exploris-480/report-first-pass.parquet. Use R 'arrow' or Python 'PyArrow' package to process
+[0:04] Saving precursor levels matrix
+[0:04] Precursor levels matrix (1% precursor and protein group FDR) saved to /tmp/fixture-research/repeat/exploris-480/report-first-pass.pr_matrix.tsv.
+[0:04] Manifest saved to /tmp/fixture-research/repeat/exploris-480/report-first-pass.manifest.txt
+[0:04] Stats report saved to /tmp/fixture-research/repeat/exploris-480/report-first-pass.stats.tsv
+[0:04] Generating spectral library:
+[0:04] 44 target and 6 decoy precursors saved
+[0:04] Spectral library saved to /tmp/fixture-research/repeat/exploris-480/empirical.parquet
+
+[0:04] Loading spectral library /tmp/fixture-research/repeat/exploris-480/empirical.parquet
+[0:04] Spectral library loaded: 4 protein isoforms, 4 protein groups and 50 precursors in 45 elution groups (targets and decoys).
+[0:04] Loading protein annotations from FASTA /mnt/10TBdrive/home/mriffle/work/find-good-small-example-dia-test-sets/exploris-480/test.fasta
+[0:04] Annotating library proteins with information from the FASTA database
+[0:04] Gene names missing for some isoforms
+[0:04] Library contains 4 proteins, and 4 genes
+[0:04] Initialising library
+[0:04] Saving the library to /tmp/fixture-research/repeat/exploris-480/empirical.parquet.skyline.speclib
+
+
+Second pass: using the newly created spectral library to reanalyse the data
+
+[0:04] File #1/5
+[0:04] Loading run /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R1.raw
+[0:05] Pre-processing...
+[0:05] 169 MS1 and 5062 MS2 scans in 57 (inferred) and 57 (encoded) cycles, 44 precursors in range
+[0:05] Calibrating with mass accuracies 26 (MS1), 20 (MS2)
+[0:05] RT window set to 0.196568
+[0:05] Recommended MS1 mass accuracy setting: 25 ppm
+[0:05] Main search
+[0:05] Removing low confidence identifications
+[0:05] Removing interfering precursors
+[0:05] Number of IDs at 0.01 FDR: 25
+[0:05] Calculating protein q-values
+[0:05] Number of genes identified at 1% FDR: 3 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:05] Quantification
+
+[0:05] File #2/5
+[0:05] Loading run /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R2.raw
+[0:06] Pre-processing...
+[0:06] 169 MS1 and 5053 MS2 scans in 57 (inferred) and 57 (encoded) cycles, 44 precursors in range
+[0:06] Calibrating with mass accuracies 30 (MS1), 20 (MS2)
+[0:06] RT window set to 0.252188
+[0:06] Recommended MS1 mass accuracy setting: 24 ppm
+[0:06] Main search
+[0:06] Removing low confidence identifications
+[0:06] Removing interfering precursors
+[0:06] Number of IDs at 0.01 FDR: 19
+[0:06] Calculating protein q-values
+[0:06] Number of genes identified at 1% FDR: 3 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:06] Quantification
+
+[0:06] File #3/5
+[0:06] Loading run /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R3.raw
+[0:06] Pre-processing...
+[0:07] 169 MS1 and 5053 MS2 scans in 57 (inferred) and 57 (encoded) cycles, 44 precursors in range
+[0:07] Calibrating with mass accuracies 30 (MS1), 20 (MS2)
+[0:07] RT window set to 0.286963
+[0:07] Recommended MS1 mass accuracy setting: 29 ppm
+[0:07] Main search
+[0:07] Removing low confidence identifications
+[0:07] Removing interfering precursors
+[0:07] Number of IDs at 0.01 FDR: 15
+[0:07] Calculating protein q-values
+[0:07] Number of genes identified at 1% FDR: 3 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:07] Quantification
+
+[0:07] File #4/5
+[0:07] Loading run /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R4.raw
+[0:07] Pre-processing...
+[0:07] 169 MS1 and 5052 MS2 scans in 57 (inferred) and 57 (encoded) cycles, 44 precursors in range
+[0:07] Calibrating with mass accuracies 30 (MS1), 20 (MS2)
+[0:07] RT window set to 0.273385
+[0:07] Recommended MS1 mass accuracy setting: 17 ppm
+[0:07] Main search
+[0:07] Removing low confidence identifications
+[0:08] Removing interfering precursors
+[0:08] Number of IDs at 0.01 FDR: 19
+[0:08] Calculating protein q-values
+[0:08] Number of genes identified at 1% FDR: 3 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:08] Quantification
+
+[0:08] File #5/5
+[0:08] Loading run /tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R5.raw
+[0:08] Pre-processing...
+[0:08] 169 MS1 and 5054 MS2 scans in 57 (inferred) and 57 (encoded) cycles, 44 precursors in range
+[0:08] Calibrating with mass accuracies 30 (MS1), 20 (MS2)
+[0:08] RT window set to 0.271272
+[0:08] Recommended MS1 mass accuracy setting: 19 ppm
+[0:08] Main search
+[0:08] Removing low confidence identifications
+[0:08] Removing interfering precursors
+[0:08] Number of IDs at 0.01 FDR: 21
+[0:08] Calculating protein q-values
+[0:08] Number of genes identified at 1% FDR: 3 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:08] Quantification
+
+[0:08] Cross-run analysis
+[0:08] Reading quantification information: 5 files
+[0:08] Target precursors at 1% global q-value: 24
+[0:08] Quantifying peptides
+WARNING: QuantUMS requires 6 or more runs for the optimisation of its hyperparameters to perform best.
+WARNING: insufficient data, training of QuantUMS parameters will be suboptimal. Either analyse a bigger dataset or supply parameters using --quant-params.
+[0:09] Quantification parameters: 0.239735, 0.104257, 0.0324443, 0.0129154, 0.0378388, 0.0151426, 0.388083, 0.0503884, 0.0602649, 0.0135688, 0.0496865, 0.0417783, 0.0127693, 0.0500005, 0.0496435, 0.0462151
+[0:09] Quantifying proteins
+[0:09] Calculating q-values for protein and gene groups
+[0:09] Calculating global q-values for protein and gene groups
+[0:09] Protein groups with global q-value <= 0.01: 0
+[0:09] Protein-level normalisation will not be performed: only 0 confidently-detected proteins, at least 100 required
+[0:09] Compressed report saved to /tmp/fixture-research/repeat/exploris-480/report.parquet. Use R 'arrow' or Python 'PyArrow' package to process
+[0:09] Saving precursor levels matrix
+[0:09] Precursor levels matrix (1% precursor and protein group FDR) saved to /tmp/fixture-research/repeat/exploris-480/report.pr_matrix.tsv.
+[0:09] Saving protein group levels matrix
+[0:09] Protein groups matrix saved to /tmp/fixture-research/repeat/exploris-480/report.pg_matrix.tsv.
+[0:09] Saving gene group levels matrix
+[0:09] Gene groups matrix saved to /tmp/fixture-research/repeat/exploris-480/report.gg_matrix.tsv.
+[0:09] Saving unique genes levels matrix
+[0:09] Unique genes matrix saved to /tmp/fixture-research/repeat/exploris-480/report.unique_genes_matrix.tsv.
+[0:09] Manifest saved to /tmp/fixture-research/repeat/exploris-480/report.manifest.txt
+[0:09] Stats report saved to /tmp/fixture-research/repeat/exploris-480/report.stats.tsv
+
+The following warnings or errors (in alphabetic order) were detected at least the indicated number of times:
+WARNING: QuantUMS requires 6 or more runs for the optimisation of its hyperparameters to perform best. : 1
+WARNING: insufficient data, training of QuantUMS parameters will be suboptimal. Either analyse a bigger dataset or supply parameters using --quant-params. : 1
+Finished
+
+
+Key publications:
+using DIA-NN: Demichev et al, Nature Methods, 2020, https://www.nature.com/articles/s41592-019-0638-x
+using QuantUMS: Grossmann et al, Nature Biotechnology, 2026, https://www.nature.com/articles/s41587-026-03131-2
+analysing PTMs: Steger et al, Nature Communications, 2021, https://www.nature.com/articles/s41467-021-25454-1
+analysing dia-PASEF: Demichev et al, Nature Communications, 2022, https://www.nature.com/articles/s41467-022-31492-0
+analysing Slice-PASEF: Szyrwiel et al, biorxiv, 2025, https://www.biorxiv.org/content/10.1101/2022.10.31.514544v3
+plexDIA / multiplexed DIA: Derks et al, Nature Biotechnology, 2023, https://www.nature.com/articles/s41587-022-01389-w
+CysQuant: Huang et al, Redox Biology, 2023, https://doi.org/10.1016/j.redox.2023.102908
+analysing scanning quadrupole non-TIMS data: Messner et al, Nature Biotechnology, 2021, https://www.nature.com/articles/s41587-021-00860-4
+[0:09] Log saved to /tmp/fixture-research/repeat/exploris-480/report.log.txt

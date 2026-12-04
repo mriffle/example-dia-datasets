@@ -1,0 +1,131 @@
+Protein.Group	Protein.Names	Genes	First.Protein.Description	N.Sequences	N.Proteotypic.Sequences	/tmp/fixture-research/pg-final/eclipse/140/raw/Evosep_JMC3_383_102723.raw	/tmp/fixture-research/pg-final/eclipse/140/raw/Evosep_JMC3_125_102023.raw	/tmp/fixture-research/pg-final/eclipse/140/raw/Evosep_JMC3_223_102323.raw	/tmp/fixture-research/pg-final/eclipse/140/raw/Evosep_JMC3_181_102223.raw	/tmp/fixture-research/pg-final/eclipse/140/raw/Evosep_JMC3_262_102423.raw
+O08553	DPYL2_MOUSE	Dpysl2	Dihydropyrimidinase-related protein 2	2	2		22314.8	36104.9	19832.3	37281.9
+O08638	MYH11_MOUSE	Myh11	Myosin-11	35	35	1.14912e+06	155939	1.06881e+06	97209.1	74715.4
+O08709	PRDX6_MOUSE	Prdx6	Peroxiredoxin-6	1	1		8110.78	15698.3	30509.5	7911.38
+O35639	ANXA3_MOUSE	Anxa3	Annexin A3	6	6		70392.8	14384.3		9215.08
+O54734	OST48_MOUSE	Ddost	Dolichyl-diphosphooligosaccharide--protein glycosyltransferase 48 kDa subunit	3	3		29489.7	8249.03	28227.2	10987.6
+O88342	WDR1_MOUSE	Wdr1	WD repeat-containing protein 1	4	4	174330	39615.7	102430	16890.1	101465
+O88569	ROA2_MOUSE	Hnrnpa2b1	Heterogeneous nuclear ribonucleoproteins A2/B1	2	2		26879.2	19892.6	43545.2	36241.5
+P05202	AATM_MOUSE	Got2	Aspartate aminotransferase, mitochondrial	2	2		26083	22914.3	21458.7	25801.8
+P06151	LDHA_MOUSE	Ldha	L-lactate dehydrogenase A chain	5	5		54524.5	44902.8	60416.3	25810.8
+P06745	G6PI_MOUSE	Gpi	Glucose-6-phosphate isomerase	3	3		14899.9	14521.9	16045.2	12090.9
+P07356	ANXA2_MOUSE	Anxa2	Annexin A2	8	8		562261	120993	235461	33122.6
+P08113	ENPL_MOUSE	Hsp90b1	Endoplasmin	8	8		109779	36396.4	123468	63831.6
+P08228	SODC_MOUSE	Sod1	Superoxide dismutase [Cu-Zn]	3	3		174566	296193	93828.9	168088
+P08249	MDHM_MOUSE	Mdh2	Malate dehydrogenase, mitochondrial	3	3		52099.1	41278.3	32505.5	13878.6
+P08752	GNAI2_MOUSE	Gnai2	Guanine nucleotide-binding protein G(i) subunit alpha-2	2	2		25242.9	9683.52	22147.8	17742.3
+P09055	ITB1_MOUSE	Itgb1	Integrin beta-1	4	4		34056	43277.7	35291.9	34942.6
+P09103	PDIA1_MOUSE	P4hb	Protein disulfide-isomerase	3	3		40230.9	6678.22	17320.4	16231.9
+P09405	NUCL_MOUSE	Nucleolin	Nucleolin	2	2		13831.7	9097.95	20679.7	16307.4
+P09470	ACE_MOUSE	Ace	Angiotensin-converting enzyme	7	7		24968	19137.8	149616	3754.84
+P10126	EF1A1_MOUSE	Eef1a1	Elongation factor 1-alpha 1	4	4		207705	162964	160726	176631
+P10639	THIO_MOUSE	Txn	Thioredoxin	3	3		47401.5	112586	45032.4	259171
+P11352	GPX1_MOUSE	Gpx1	Glutathione peroxidase 1	3	3		46118.5	73878.4		80362.5
+P11499	HS90B_MOUSE	Hsp90ab1	Heat shock protein HSP 90-beta	8	7		136629	115397	183235	107413
+P12970	RL7A_MOUSE	Rpl7a	Large ribosomal subunit protein eL8	1	1		20377	12504.6	32773.7	20565.2
+P14115	RL27A_MOUSE	Rpl27a	Large ribosomal subunit protein uL15	2	2		38166.8	9122.49	37009.8	24088.9
+P14131	RS16_MOUSE	Rps16	Small ribosomal subunit protein uS9	2	2		18547.2	12669.5	27007.4	25532.4
+P14148	RL7_MOUSE	Rpl7	Large ribosomal subunit protein uL30	3	3		22059.8	7557.41	11804	13267.3
+P14152	MDHC_MOUSE	Mdh1	Malate dehydrogenase, cytoplasmic	2	2		25253	41163.3	79476.8	45941.4
+P14206	RSSA_MOUSE	Rpsa	Small ribosomal subunit protein uS2	2	2		34862.8	11887.6	28110.3	
+P14211	CALR_MOUSE	Calr	Calreticulin	2	2	132500	118266	23834.8	101107	36860.9
+P14733	LMNB1_MOUSE	Lmnb1	Lamin-B1	2	2		28734.6		20054.2	41929.9
+P14824	ANXA6_MOUSE	Anxa6	Annexin A6	6	6	104312	16625.6	320934	43884	40041.3
+P16045	LEG1_MOUSE	Lgals1	Galectin-1	1	1	277886	26071	210670	175284	77714.2
+P16858	G3P_MOUSE	Gapdh	Glyceraldehyde-3-phosphate dehydrogenase	2	2		119331	196612	119217	71637
+P17742	PPIA_MOUSE	Ppia	Peptidyl-prolyl cis-trans isomerase A	3	3	203909	439099	501172	339605	212976
+P17751	TPIS_MOUSE	Tpi1	Triosephosphate isomerase	4	4	87710.6	19158.4	29512.2	25972.9	12142.1
+P18760	COF1_MOUSE	Cfl1	Cofilin-1	3	3	341621	57606.3	141063	32426.8	60668.3
+P19783	COX41_MOUSE	Cox4i1	Cytochrome c oxidase subunit 4 isoform 1, mitochondrial	1	1		14215.9	11862.6	2893.63	26931.7
+P20029	BIP_MOUSE	Hspa5	Endoplasmic reticulum chaperone BiP	6	4		56545.3	65820.9	69551.8	69927.9
+P20152	VIME_MOUSE	Vim	Vimentin	18	18	558993	1.24014e+06	2.09767e+06	342883	440253
+P21956	MFGM_MOUSE	Mfge8	Lactadherin	3	3		42631		92112.8	259442
+P21981	TGM2_MOUSE	Tgm2	Protein-glutamine gamma-glutamyltransferase 2	7	7	62604.1	155913	65063.2	29961.6	9248.94
+P26039	TLN1_MOUSE	Tln1	Talin-1	14	14	396253	72063.6	78309.6	41753.6	37198.4
+P26041	MOES_MOUSE	Msn	Moesin	5	5		73228.7	70970.4	42287.2	48247
+P26443	DHE3_MOUSE	Glud1	Glutamate dehydrogenase 1, mitochondrial	5	5		99912.7	71443.4	49977.9	67933.9
+P27773	PDIA3_MOUSE	Pdia3	Protein disulfide-isomerase A3	4	4		136213	49251.7	46440.1	40832.8
+P35564	CALX_MOUSE	Canx	Calnexin	2	2			33764.4	12191.9	27475.1
+P35700	PRDX1_MOUSE	Prdx1	Peroxiredoxin-1	4	4		45070.8	61595.4	43997.2	90854.4
+P37804	TAGL_MOUSE	Tagln	Transgelin	4	4	720649	35561.3	1.10716e+06	52558.4	
+P39054	DYN2_MOUSE	Dnm2	Dynamin-2	1	1		4471.09	3225.44	14233.1	10876.9
+P40142	TKT_MOUSE	Tkt	Transketolase	2	2		12967.2	42539.7	19365.3	56270.3
+P42932	TCPQ_MOUSE	Cct8	T-complex protein 1 subunit theta	2	2		6319.71	5929.64	6950.43	7790.75
+P45376	ALDR_MOUSE	Akr1b1	Aldo-keto reductase family 1 member B1	1	1		9776.66	6712.82	25417.3	23318.6
+P46638	RB11B_MOUSE	Rab11b	Ras-related protein Rab-11B	3	3		66763.4	9833.75	19353.7	19060
+P47738	ALDH2_MOUSE	Aldh2	Aldehyde dehydrogenase, mitochondrial	3	3		49450.7	31938.8		61631.3
+P47757	CAPZB_MOUSE	Capzb	F-actin-capping protein subunit beta	2	2		39104.3	31683.5	14045.5	24393.6
+P47911	RL6_MOUSE	Rpl6	Large ribosomal subunit protein eL6	2	2		31505.2	16742.9	29089.1	17994
+P48036	ANXA5_MOUSE	Anxa5	Annexin A5	7	7	309774	168285	138008	235802	283503
+P48678	LMNA_MOUSE	Lmna	Prelamin-A/C	15	15		125905	217641	133144	36353.6
+P48962	ADT1_MOUSE	Slc25a4	ADP/ATP translocase 1	3	3		28375.5	13360.1	52192.9	24912.7
+P50544	ACADV_MOUSE	Acadvl	Very long-chain specific acyl-CoA dehydrogenase, mitochondrial	1	1			13461.6		
+P51150	RAB7A_MOUSE	Rab7a	Ras-related protein Rab-7a	3	3		29445	4035.58	33785.7	38044
+P52480	KPYM_MOUSE	Pkm	Pyruvate kinase PKM	6	6		41762.9	87751.3	39865.8	35838.4
+P54071	IDHP_MOUSE	Idh2	Isocitrate dehydrogenase [NADP], mitochondrial	4	4			33196.3	20939.5	27565.9
+P56480	ATPB_MOUSE	Atp5f1b	ATP synthase F(1) complex catalytic subunit beta, mitochondrial	2	2		84117	47810.4	58883.5	81999.3
+P58252	EF2_MOUSE	Eef2	Elongation factor 2	1	1	56200.3	16813.7		15189.8	
+P58774	TPM2_MOUSE	Tpm2	Tropomyosin beta chain	4	4	773907	87994.3	678183	8111.52	17946.5
+P59999	ARPC4_MOUSE	Arpc4	Actin-related protein 2/3 complex subunit 4	3	3		8844.81	24923.3	24005.7	40666.6
+P60335	PCBP1_MOUSE	Pcbp1	Poly(rC)-binding protein 1	1	1			17994.4		21473.7
+P60766	CDC42_MOUSE	Cdc42	Cell division control protein 42 homolog	3	3		37711.8	30891	34696.4	33000.5
+P61021	RAB5B_MOUSE	Rab5b	Ras-related protein Rab-5B	1	1		53900.9	18490.3	25281.9	21820
+P61089	UBE2N_MOUSE	Ube2n	Ubiquitin-conjugating enzyme E2 N	2	2		13624.6	20133.3	29810.8	22343.7
+P61979	HNRPK_MOUSE	Hnrnpk	Heterogeneous nuclear ribonucleoprotein K	2	2		15656.4	2893.93	13366.9	7049.7
+P62259	1433E_MOUSE	Ywhae	14-3-3 protein epsilon	2	2		29465.8	35130.7	39801.8	34146.7
+P62806	H4_MOUSE	H4c1	Histone H4	4	4	168836	3.0605e+06	796166	2.18003e+06	3.01021e+06
+P62821	RAB1A_MOUSE	Rab1a	Ras-related protein Rab-1A	3	3		78781.1	17886.2	95338.1	95984.8
+P62827	RAN_MOUSE	Ran	GTP-binding nuclear protein Ran	3	3		32224.6	11795.7	30722.8	24978.5
+P62852	RS25_MOUSE	Rps25	Small ribosomal subunit protein eS25	3	3		26688.1	7570.93	26112	9952.35
+P62908	RS3_MOUSE	Rps3	Small ribosomal subunit protein uS3	1	1		7773.07	4538.74	5679.7	7290.06
+P62918	RL8_MOUSE	Rpl8	Large ribosomal subunit protein uL2	1	1		29841.8	9674.71	8081.32	14037.9
+P62962	PROF1_MOUSE	Pfn1	Profilin-1	2	2		32426.3	51923.4	54522	113407
+P62983	RS27A_MOUSE	Rps27a	Ubiquitin-ribosomal protein eS31 fusion protein	2	2		308812	131966	205398	206724
+P63017	HSP7C_MOUSE	Hspa8	Heat shock cognate 71 kDa protein	4	4		708426	369620	472029	752680
+P63038	CH60_MOUSE	Hspd1	60 kDa heat shock protein, mitochondrial	2	2		15472.2	16602.3	10012.9	14605.6
+P63101	1433Z_MOUSE	Ywhaz	14-3-3 protein zeta/delta	2	2		105091	39115	51625.3	6572.28
+P68134	ACTS_MOUSE	Acta1	Actin, alpha skeletal muscle	9	9	2.54814e+06	1.28378e+06	8.09916e+06	1.10083e+06	1.16823e+06
+P68369	TBA1A_MOUSE	Tuba1a	Tubulin alpha-1A chain	8	8	356656	139881	177811	159191	274318
+P68510	1433F_MOUSE	Ywhah	14-3-3 protein eta	2	1		90722.1	63365.9	36825.1	41754.1
+P80317	TCPZ_MOUSE	Cct6a	T-complex protein 1 subunit zeta	1	1			5583.16		
+P97371	PSME1_MOUSE	Psme1	Proteasome activator complex subunit 1	2	2	124140	16327.4	21539.1	7686.51	18023
+P97384	ANX11_MOUSE	Anxa11	Annexin A11	2	2			30410.4		
+P99024	TBB5_MOUSE	Tubb5	Tubulin beta-5 chain	3	3	172163	70824	490022	100971	186693
+P99027	RLA2_MOUSE	Rplp2	Large ribosomal subunit protein P2	2	2		153303	22781.5	35696.9	26977.4
+P99029	PRDX5_MOUSE	Prdx5	Peroxiredoxin-5, mitochondrial	4	4		18885.1	22837.6	39546.8	62521.8
+Q01853	TERA_MOUSE	Vcp	Transitional endoplasmic reticulum ATPase	2	2		19373.3	7367.64	16330.9	13736.3
+Q02053	UBA1_MOUSE	Uba1	Ubiquitin-like modifier-activating enzyme 1	3	3		5059.61	9789	5320.24	3323.46
+Q03265	ATPA_MOUSE	Atp5f1a	ATP synthase F(1) complex subunit alpha, mitochondrial	6	6		90906.7	71875.8	43317.1	84659.6
+Q3TEA8	HP1B3_MOUSE	Hp1bp3	Heterochromatin protein 1-binding protein 3	2	2		1920.99	30183.6	7197.43	
+Q3UW53	NIBA1_MOUSE	Niban1	Protein Niban 1	1	1			6907.06		11435.9
+Q60930	VDAC2_MOUSE	Vdac2	Non-selective voltage-gated ion channel VDAC2	3	3		21627.3	24141	22407.6	45070.3
+Q60932	VDAC1_MOUSE	Vdac1	Non-selective voltage-gated ion channel VDAC1	3	3		29631	64545.4	22057.1	15556.1
+Q61171	PRDX2_MOUSE	Prdx2	Peroxiredoxin-2	2	2		33129.9	55789.3	81646.2	30793.7
+Q61598	GDIB_MOUSE	Gdi2	Rab GDP dissociation inhibitor beta	4	4		43071.3	32093.6	41392.4	44214.6
+Q64524	H2B2E_MOUSE	H2bc21	Histone H2B type 2-E	2	2	106010	4.18773e+06	987908	2.85653e+06	3.39047e+06
+Q68FD5	CLH1_MOUSE	Cltc	Clathrin heavy chain 1	9	9		47569.2	20750.2	46123.3	69564.4
+Q69ZN7	MYOF_MOUSE	Myof	Myoferlin	4	4		75658.9		46858.8	
+Q6IRU2	TPM4_MOUSE	Tpm4	Tropomyosin alpha-4 chain	2	2		26677.2	405162	40264.3	17369.8
+Q6ZWN5	RS9_MOUSE	Rps9	Small ribosomal subunit protein uS4	1	1			6176.22	31088.9	
+Q7TMM9	TBB2A_MOUSE	Tubb2a	Tubulin beta-2A chain	1	1		6392.9	10743.9	16861.7	53080.5
+Q8BP67	RL24_MOUSE	Rpl24	Large ribosomal subunit protein eL24	1	1		28985.4	11992.9	12965.3	13822.8
+Q8BTM8	FLNA_MOUSE	Flna	Filamin-A	27	27	548352	83417.3	558225	59372.5	20775.8
+Q8R081	HNRPL_MOUSE	Hnrnpl	Heterogeneous nuclear ribonucleoprotein L	1	1		7597.08		9018.45	
+Q8VEK3	HNRPU_MOUSE	Hnrnpu	Heterogeneous nuclear ribonucleoprotein U	1	1			6541.69	8722.2	8732.24
+Q922R8	PDIA6_MOUSE	Pdia6	Protein disulfide-isomerase A6	3	3		39017.7	9827.05	14667.1	26984.1
+Q99JI6	RAP1B_MOUSE	Rap1b	Ras-related protein Rap-1b	3	3	231712	50395.1	40571.1	60363.3	73326.9
+Q99JY0	ECHB_MOUSE	Hadhb	Trifunctional enzyme subunit beta, mitochondrial	2	2		17191.1	22489.7	11603	8964.64
+Q99K51	PLST_MOUSE	Pls3	Plastin-3	5	5			12439.1	26153.6	46171.6
+Q99KI0	ACON_MOUSE	Aco2	Aconitate hydratase, mitochondrial	1	1		7914.12			
+Q9CQV8	1433B_MOUSE	Ywhab	14-3-3 protein beta/alpha	2	2		43698.5	48052.5	58866.3	28866.6
+Q9D8N0	EF1G_MOUSE	Eef1g	Elongation factor 1-gamma	1	1		5666.27	6589.14		4201.6
+Q9DB20	ATPO_MOUSE	Atp5po	ATP synthase peripheral stalk subunit OSCP, mitochondrial	3	3		16659.9	11764	9087.14	14562.2
+Q9DBG6	RPN2_MOUSE	Rpn2	Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit 2	1	1		5553.73		5519.87	
+Q9EQP2	EHD4_MOUSE	Ehd4	EH domain-containing protein 4	2	2		82028.5	12239.7	3719.12	24193.3
+Q9JHU4	DYHC1_MOUSE	Dync1h1	Cytoplasmic dynein 1 heavy chain 1	1	1				989.037	
+Q9QYB1	CLIC4_MOUSE	Clic4	Chloride intracellular channel protein 4	2	2		37616.2	27525.9	60360.3	18574.6
+Q9QZQ8	H2AY_MOUSE	Macroh2a1	Core histone macro-H2A.1	4	4		44665.2	21594.5	18594.9	31486.6
+Q9R0P5	DEST_MOUSE	Dstn	Destrin	5	5	765730	199066	468174	63331.6	29769.2
+Q9WVA4	TAGL2_MOUSE	Tagln2	Transgelin-2	6	6		30343.9	586976	110511	60465.9
+Q9Z1Q5	CLIC1_MOUSE	Clic1	Chloride intracellular channel protein 1	2	2	2.09292e+06	9420.68	5402.08	2759.76	27009.5
+Q9Z2U0	PSA7_MOUSE	Psma7	Proteasome subunit alpha type-7	1	1			4709.99	4614.27	

@@ -1,0 +1,6 @@
+File.Name	Precursors.Identified	Proteins.Identified	Total.Quantity	MS1.Signal	MS2.Signal	FWHM.Scans	FWHM.RT	Median.Mass.Acc.MS1	Median.Mass.Acc.MS1.Corrected	Median.Mass.Acc.MS2	Median.Mass.Acc.MS2.Corrected	Normalisation.Instability	Median.RT.Prediction.Acc	Average.Peptide.Length	Average.Peptide.Charge	Average.Missed.Tryptic.Cleavages
+/tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R1.raw	25	0	5.49082e+07	18281209202	15524120932	4.872	0.357	5.94175	3.35817	3.54995	1.88764	0.113092	0.00875009	14.64	2.32	0.12
+/tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R2.raw	19	0	3.81862e+07	14527397042	11260132235	5.956	0.438	9.59002	3.31654	5.59247	3.59046	0.0705373	0.0508749	15.526	2.263	0.053
+/tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R3.raw	15	0	2.54715e+07	12721024457	8905089189	5.223	0.385	6.50003	3.7622	4.76509	2.48819	0	0.055577	15.6	2.2	0.067
+/tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R4.raw	19	0	2.57866e+07	11704966434	7635970502	6.096	0.45	10.5766	2.54609	5.3206	3.31753	0.0246425	0.0584826	15.263	2.263	0.053
+/tmp/fixture-research/repeat/exploris-480/raw/Hela_Emitter_20_R5.raw	21	0	2.29352e+07	11227260040	7140248919	5.877	0.433	8.43289	2.67737	4.72654	4.32979	0.0102459	0.0469263	14.619	2.238	0.095

@@ -1,0 +1,6 @@
+File.Name	Precursors.Identified	Proteins.Identified	Total.Quantity	MS1.Signal	MS2.Signal	FWHM.Scans	FWHM.RT	Median.Mass.Acc.MS1	Median.Mass.Acc.MS1.Corrected	Median.Mass.Acc.MS2	Median.Mass.Acc.MS2.Corrected	Normalisation.Instability	Median.RT.Prediction.Acc	Average.Peptide.Length	Average.Peptide.Charge	Average.Missed.Tryptic.Cleavages
+/tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_383_102723.raw	35	0	612048	2562099327	646919022	1.759	0.219	2.00697	0.260578	4.90705	0.203868	1	0.427475	12.833	2.5	0.139
+/tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_125_102023.raw	66	0	2.82133e+06	2138224249	593573111	1.725	0.216	1.49622	0.409187	4.44436	0.295957	0.320473	0.528691	11.294	2.221	0.147
+/tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_223_102323.raw	157	0	1.0775e+07	2084583624	591246971	1.705	0.213	1.75039	0.648446	4.66813	0.215933	1	0.330655	11.595	2.329	0.225
+/tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_181_102223.raw	77	0	3.61403e+06	2434399869	623273397	1.623	0.203	1.38084	0.337774	4.5753	0.323731	0.97053	0.492897	11.413	2.25	0.175
+/tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_262_102423.raw	45	0	2.30953e+06	4055097411	907847702	1.723	0.215	0	0	4.46333	0.341371	0.133296	1.02753	11.213	2.213	0.128

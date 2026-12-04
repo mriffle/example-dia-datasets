@@ -1,0 +1,268 @@
+
+DIA-NN 2.7.0 Academia  (Data-Independent Acquisition by Neural Networks)
+Compiled on Sep 15 2026 15:30:01
+Current date and time: Fri Dec  4 22:41:46 2026
+Logical CPU cores: 64
+Thread number set to 4
+A spectral library will be generated
+MBR enabled; .quant files will only be saved to disk during the first pass
+Precursor/protein x samples expression level matrices will be saved along with the main report
+Output will be filtered at 0.01 FDR
+DIA-NN will automatically optimise the mass accuracy for the first run of the experiment, use this mode for preliminary analyses only
+
+5 files will be processed
+[0:00] Loading spectral library /tmp/fixture-research/repeat/fusion-lumos/library.predicted.speclib
+[0:00] Library annotated with sequence database(s): /mnt/10TBdrive/home/mriffle/work/find-good-small-example-dia-test-sets/fusion-lumos/test.fasta
+[0:00] Spectral library loaded: 6 protein isoforms, 6 protein groups and 1204 precursors in 608 elution groups (targets and decoys).
+[0:00] Loading protein annotations from FASTA /mnt/10TBdrive/home/mriffle/work/find-good-small-example-dia-test-sets/fusion-lumos/test.fasta
+[0:00] Annotating library proteins with information from the FASTA database
+[0:00] Gene names missing for some isoforms
+[0:00] Library contains 5 proteins, and 5 genes
+[0:00] Initialising library
+
+First pass: generating a spectral library from DIA data
+
+[0:00] File #1/5
+[0:00] Loading run /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E3_1_15min_2.raw
+[0:01] Pre-processing...
+[0:01] 592 MS1 and 17760 MS2 scans in 592 (inferred) and 592 (encoded) cycles, 1119 precursors in range
+[0:01] Calibrating with mass accuracies 30 (MS1), 57 (MS2)
+[0:01] Cannot perform MS1 mass calibration, too few confidently identified precursors
+[0:01] RT window set to 2.10746
+[0:01] Peak width: 2.675
+[0:01] Scan window radius set to 5
+[0:01] Recommended MS1 mass accuracy setting: 2 ppm
+[0:04] Optimised mass accuracy: 10 ppm
+[0:05] Main search
+[0:05] Removing low confidence identifications
+[0:05] Removing interfering precursors
+[0:05] Too few confident identifications, neural networks will not be used
+[0:05] Number of IDs at 0.01 FDR: 45
+[0:05] Calculating protein q-values
+[0:05] Number of genes identified at 1% FDR: 4 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:05] Quantification
+[0:05] Quantification information saved to /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E3_1_15min_2.raw.quant
+
+[0:05] File #2/5
+[0:05] Loading run /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E4_10_15min_2.raw
+[0:06] Pre-processing...
+[0:06] 590 MS1 and 17700 MS2 scans in 590 (inferred) and 590 (encoded) cycles, 1119 precursors in range
+[0:06] Calibrating with mass accuracies 20 (MS1), 25 (MS2)
+[0:06] RT window set to 1.86394
+[0:06] Recommended MS1 mass accuracy setting: 1.6 ppm
+[0:07] Main search
+[0:07] Removing low confidence identifications
+[0:07] Removing interfering precursors
+[0:07] Training neural networks on 269 target and 228 decoy PSMs
+[0:09] Disabling neural networks
+[0:09] Number of IDs at 0.01 FDR: 111
+[0:09] Calculating protein q-values
+[0:09] Number of genes identified at 1% FDR: 4 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:09] Quantification
+[0:09] Quantification information saved to /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E4_10_15min_2.raw.quant
+
+[0:09] File #3/5
+[0:09] Loading run /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E4_1_15min_2.raw
+[0:10] Pre-processing...
+[0:10] 590 MS1 and 17700 MS2 scans in 590 (inferred) and 590 (encoded) cycles, 1119 precursors in range
+[0:10] Calibrating with mass accuracies 20 (MS1), 25 (MS2)
+[0:10] RT window set to 1.36276
+[0:10] Recommended MS1 mass accuracy setting: 3 ppm
+[0:11] Main search
+[0:11] Removing low confidence identifications
+[0:11] Removing interfering precursors
+[0:11] Too few confident identifications, neural networks will not be used
+[0:11] Number of IDs at 0.01 FDR: 42
+[0:11] Calculating protein q-values
+[0:11] Number of genes identified at 1% FDR: 4 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:11] Quantification
+[0:11] Quantification information saved to /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E4_1_15min_2.raw.quant
+
+[0:11] File #4/5
+[0:11] Loading run /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E5_10_15min_2.raw
+[0:12] Pre-processing...
+[0:12] 591 MS1 and 17730 MS2 scans in 591 (inferred) and 591 (encoded) cycles, 1119 precursors in range
+[0:12] Calibrating with mass accuracies 20 (MS1), 25 (MS2)
+[0:12] RT window set to 1.4315
+[0:12] Recommended MS1 mass accuracy setting: 1.9 ppm
+[0:13] Main search
+[0:13] Removing low confidence identifications
+[0:14] Removing interfering precursors
+[0:14] Training neural networks on 276 target and 234 decoy PSMs
+[0:16] Disabling neural networks
+[0:16] Number of IDs at 0.01 FDR: 108
+[0:16] Calculating protein q-values
+[0:16] Number of genes identified at 1% FDR: 4 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:16] Quantification
+[0:16] Quantification information saved to /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E5_10_15min_2.raw.quant
+
+[0:16] File #5/5
+[0:16] Loading run /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E5_1_15min_2.raw
+[0:16] Pre-processing...
+[0:17] 591 MS1 and 17730 MS2 scans in 591 (inferred) and 591 (encoded) cycles, 1119 precursors in range
+[0:17] Calibrating with mass accuracies 20 (MS1), 25 (MS2)
+[0:17] RT window set to 1.87457
+[0:17] Recommended MS1 mass accuracy setting: 2.7 ppm
+[0:17] Main search
+[0:17] Removing low confidence identifications
+[0:18] Removing interfering precursors
+[0:18] Too few confident identifications, neural networks will not be used
+[0:18] Number of IDs at 0.01 FDR: 46
+[0:18] Calculating protein q-values
+[0:18] Number of genes identified at 1% FDR: 4 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:18] Quantification
+[0:18] Quantification information saved to /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E5_1_15min_2.raw.quant
+
+[0:18] Cross-run analysis
+[0:18] Reading quantification information: 5 files
+[0:18] Target precursors at 1% global q-value: 116
+[0:18] Quantifying peptides
+[0:18] Assembling protein groups
+[0:18] Quantifying proteins
+[0:18] Calculating q-values for protein and gene groups
+[0:18] Calculating global q-values for protein and gene groups
+[0:18] Protein groups with global q-value <= 0.01: 0
+[0:18] Protein-level normalisation will not be performed: only 0 confidently-detected proteins, at least 100 required
+[0:18] Compressed report saved to /tmp/fixture-research/repeat/fusion-lumos/report-first-pass.parquet. Use R 'arrow' or Python 'PyArrow' package to process
+[0:18] Saving precursor levels matrix
+[0:18] Precursor levels matrix (1% precursor and protein group FDR) saved to /tmp/fixture-research/repeat/fusion-lumos/report-first-pass.pr_matrix.tsv.
+[0:18] Manifest saved to /tmp/fixture-research/repeat/fusion-lumos/report-first-pass.manifest.txt
+[0:18] Stats report saved to /tmp/fixture-research/repeat/fusion-lumos/report-first-pass.stats.tsv
+[0:18] Generating spectral library:
+[0:18] 101 target and 5 decoy precursors saved
+WARNING: 36 precursors without any fragments annotated were skipped
+[0:18] Spectral library saved to /tmp/fixture-research/repeat/fusion-lumos/empirical.parquet
+
+[0:18] Loading spectral library /tmp/fixture-research/repeat/fusion-lumos/empirical.parquet
+[0:18] Spectral library loaded: 5 protein isoforms, 5 protein groups and 106 precursors in 99 elution groups (targets and decoys).
+[0:18] Loading protein annotations from FASTA /mnt/10TBdrive/home/mriffle/work/find-good-small-example-dia-test-sets/fusion-lumos/test.fasta
+[0:18] Annotating library proteins with information from the FASTA database
+[0:18] Gene names missing for some isoforms
+[0:18] Library contains 5 proteins, and 5 genes
+[0:18] Initialising library
+[0:18] Saving the library to /tmp/fixture-research/repeat/fusion-lumos/empirical.parquet.skyline.speclib
+
+
+Second pass: using the newly created spectral library to reanalyse the data
+
+[0:18] File #1/5
+[0:18] Loading run /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E3_1_15min_2.raw
+[0:19] Pre-processing...
+[0:19] 592 MS1 and 17760 MS2 scans in 592 (inferred) and 592 (encoded) cycles, 101 precursors in range
+[0:19] Calibrating with mass accuracies 20 (MS1), 25 (MS2)
+[0:19] RT window set to 1.15552
+[0:19] Recommended MS1 mass accuracy setting: 2.2 ppm
+[0:19] Main search
+[0:19] Removing low confidence identifications
+[0:19] Removing interfering precursors
+[0:19] Too few confident identifications, neural networks will not be used
+[0:19] Number of IDs at 0.01 FDR: 41
+[0:19] Calculating protein q-values
+[0:19] Number of genes identified at 1% FDR: 4 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:19] Quantification
+
+[0:19] File #2/5
+[0:19] Loading run /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E4_10_15min_2.raw
+[0:20] Pre-processing...
+[0:20] 590 MS1 and 17700 MS2 scans in 590 (inferred) and 590 (encoded) cycles, 101 precursors in range
+[0:20] Calibrating with mass accuracies 20 (MS1), 25 (MS2)
+[0:20] RT window set to 0.564367
+[0:20] Recommended MS1 mass accuracy setting: 1.4 ppm
+[0:20] Main search
+[0:21] Removing low confidence identifications
+[0:21] Removing interfering precursors
+[0:21] Too few confident identifications, neural networks will not be used
+[0:21] Number of IDs at 0.01 FDR: 94
+[0:21] Calculating protein q-values
+[0:21] Number of genes identified at 1% FDR: 4 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:21] Quantification
+
+[0:21] File #3/5
+[0:21] Loading run /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E4_1_15min_2.raw
+[0:21] Pre-processing...
+[0:21] 590 MS1 and 17700 MS2 scans in 590 (inferred) and 590 (encoded) cycles, 101 precursors in range
+[0:21] Calibrating with mass accuracies 20 (MS1), 25 (MS2)
+[0:22] RT window set to 0.839447
+[0:22] Recommended MS1 mass accuracy setting: 2.8 ppm
+[0:22] Main search
+[0:22] Removing low confidence identifications
+[0:22] Removing interfering precursors
+[0:22] Too few confident identifications, neural networks will not be used
+[0:22] Number of IDs at 0.01 FDR: 34
+[0:22] Calculating protein q-values
+[0:22] Number of genes identified at 1% FDR: 4 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:22] Quantification
+
+[0:22] File #4/5
+[0:22] Loading run /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E5_10_15min_2.raw
+[0:23] Pre-processing...
+[0:23] 591 MS1 and 17730 MS2 scans in 591 (inferred) and 591 (encoded) cycles, 101 precursors in range
+[0:23] Calibrating with mass accuracies 20 (MS1), 25 (MS2)
+[0:23] RT window set to 0.648707
+[0:23] Recommended MS1 mass accuracy setting: 2.4 ppm
+[0:23] Main search
+[0:23] Removing low confidence identifications
+[0:24] Removing interfering precursors
+[0:24] Too few confident identifications, neural networks will not be used
+[0:24] Number of IDs at 0.01 FDR: 99
+[0:24] Calculating protein q-values
+[0:24] Number of genes identified at 1% FDR: 4 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:24] Quantification
+
+[0:24] File #5/5
+[0:24] Loading run /tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E5_1_15min_2.raw
+[0:24] Pre-processing...
+[0:24] 591 MS1 and 17730 MS2 scans in 591 (inferred) and 591 (encoded) cycles, 101 precursors in range
+[0:24] Calibrating with mass accuracies 20 (MS1), 25 (MS2)
+[0:25] RT window set to 0.857041
+[0:25] Recommended MS1 mass accuracy setting: 3 ppm
+[0:25] Main search
+[0:25] Removing low confidence identifications
+[0:25] Removing interfering precursors
+[0:25] Too few confident identifications, neural networks will not be used
+[0:25] Number of IDs at 0.01 FDR: 38
+[0:25] Calculating protein q-values
+[0:25] Number of genes identified at 1% FDR: 4 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:25] Quantification
+
+[0:25] Cross-run analysis
+[0:25] Reading quantification information: 5 files
+[0:25] Target precursors at 1% global q-value: 46
+[0:25] Quantifying peptides
+WARNING: QuantUMS requires 6 or more runs for the optimisation of its hyperparameters to perform best.
+WARNING: insufficient data, training of QuantUMS parameters will be suboptimal. Either analyse a bigger dataset or supply parameters using --quant-params.
+[0:25] Quantification parameters: 0.173308, 0.0593391, 0.0230028, 0.00960653, 0.0114196, 0.0103797, 0.00928956, 0.029848, 0.0114365, 0.0190527, 0.0280268, 0.0127032, 0.0585961, 0.0486527, 0.0190378, 0.00826742
+[0:25] Quantifying proteins
+[0:25] Calculating q-values for protein and gene groups
+[0:25] Calculating global q-values for protein and gene groups
+[0:25] Protein groups with global q-value <= 0.01: 0
+[0:25] Protein-level normalisation will not be performed: only 0 confidently-detected proteins, at least 100 required
+[0:25] Compressed report saved to /tmp/fixture-research/repeat/fusion-lumos/report.parquet. Use R 'arrow' or Python 'PyArrow' package to process
+[0:25] Saving precursor levels matrix
+[0:25] Precursor levels matrix (1% precursor and protein group FDR) saved to /tmp/fixture-research/repeat/fusion-lumos/report.pr_matrix.tsv.
+[0:25] Saving protein group levels matrix
+[0:25] Protein groups matrix saved to /tmp/fixture-research/repeat/fusion-lumos/report.pg_matrix.tsv.
+[0:25] Saving gene group levels matrix
+[0:25] Gene groups matrix saved to /tmp/fixture-research/repeat/fusion-lumos/report.gg_matrix.tsv.
+[0:25] Saving unique genes levels matrix
+[0:25] Unique genes matrix saved to /tmp/fixture-research/repeat/fusion-lumos/report.unique_genes_matrix.tsv.
+[0:25] Manifest saved to /tmp/fixture-research/repeat/fusion-lumos/report.manifest.txt
+[0:25] Stats report saved to /tmp/fixture-research/repeat/fusion-lumos/report.stats.tsv
+
+The following warnings or errors (in alphabetic order) were detected at least the indicated number of times:
+WARNING: 36 precursors without any fragments annotated were skipped : 1
+WARNING: QuantUMS requires 6 or more runs for the optimisation of its hyperparameters to perform best. : 1
+WARNING: insufficient data, training of QuantUMS parameters will be suboptimal. Either analyse a bigger dataset or supply parameters using --quant-params. : 1
+Finished
+
+
+Key publications:
+using DIA-NN: Demichev et al, Nature Methods, 2020, https://www.nature.com/articles/s41592-019-0638-x
+using QuantUMS: Grossmann et al, Nature Biotechnology, 2026, https://www.nature.com/articles/s41587-026-03131-2
+analysing PTMs: Steger et al, Nature Communications, 2021, https://www.nature.com/articles/s41467-021-25454-1
+analysing dia-PASEF: Demichev et al, Nature Communications, 2022, https://www.nature.com/articles/s41467-022-31492-0
+analysing Slice-PASEF: Szyrwiel et al, biorxiv, 2025, https://www.biorxiv.org/content/10.1101/2022.10.31.514544v3
+plexDIA / multiplexed DIA: Derks et al, Nature Biotechnology, 2023, https://www.nature.com/articles/s41587-022-01389-w
+CysQuant: Huang et al, Redox Biology, 2023, https://doi.org/10.1016/j.redox.2023.102908
+analysing scanning quadrupole non-TIMS data: Messner et al, Nature Biotechnology, 2021, https://www.nature.com/articles/s41587-021-00860-4
+[0:25] Log saved to /tmp/fixture-research/repeat/fusion-lumos/report.log.txt

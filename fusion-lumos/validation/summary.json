@@ -1,0 +1,19 @@
+{
+  "dataset": "MSV000088274",
+  "raw_bytes": 412596288,
+  "fasta_bytes": 4388,
+  "positive_entries": 4,
+  "negative_entries": 2,
+  "anchors": [
+    "P08670",
+    "P02545"
+  ],
+  "wall_seconds": 28.130499182036147,
+  "min_final": 34,
+  "max_final": 46,
+  "raw_seconds_scope": "Prediction plus fresh two-pass native RAW DIA-NN search including library export",
+  "discovery_fasta_entries": 95,
+  "discovery_fasta_sha256": "870b79057e7490d18ff4ab8b3f3b47c261b4bc287ae071b5fd796f54fa4ea75c",
+  "fasta_sha256": "5d59ea4f4ab33c1f27fb4f1a387ece3fc5743b2b988804d7d03127aebd8159c8",
+  "diann_sha256": "8108ea214d96043837f2881f0ca405f049d937b50fe6152b608b7015bf6cd49c"
+}

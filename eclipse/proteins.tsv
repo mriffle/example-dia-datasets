@@ -1,0 +1,14 @@
+accession	role	amino_acids	discovery_runs	minimum_discovery_peptides	minimum_peptides_across_validation_runs_and_passes	sequence_source
+Q8BTM8	positive_anchor	2647	5	5	5	https://rest.uniprot.org/uniprotkb/Q8BTM8.fasta
+P63268	positive_anchor	376	5	5	5	https://rest.uniprot.org/uniprotkb/P63268.fasta
+O08638	observed_target	1972	5	3	3	https://rest.uniprot.org/uniprotkb/O08638.fasta
+Q9R0P5	observed_target	165	5	3	1	https://rest.uniprot.org/uniprotkb/Q9R0P5.fasta
+P20152	observed_target	466	5	2	3	https://rest.uniprot.org/uniprotkb/P20152.fasta
+P62806	observed_target	103	5	2	2	https://rest.uniprot.org/uniprotkb/P62806.fasta
+P37804	observed_target	201	5	2	0	https://rest.uniprot.org/uniprotkb/P37804.fasta
+P26039	observed_target	2541	5	1	1	https://rest.uniprot.org/uniprotkb/P26039.fasta
+P10649	observed_target	218	5	1	1	https://rest.uniprot.org/uniprotkb/P10649.fasta
+P17742	observed_target	164	5	1	1	https://rest.uniprot.org/uniprotkb/P17742.fasta
+P99024	observed_target	444	5	1	1	https://rest.uniprot.org/uniprotkb/P99024.fasta
+TESTNEG1	expected_absent	170			0	generated synthetic control
+TESTNEG2	expected_absent	144			0	generated synthetic control

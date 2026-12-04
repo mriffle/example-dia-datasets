@@ -1,0 +1,19 @@
+{
+  "dataset": "PXD070599",
+  "raw_bytes": 681681367,
+  "fasta_bytes": 5423,
+  "positive_entries": 8,
+  "negative_entries": 2,
+  "anchors": [
+    "P08670",
+    "P60174"
+  ],
+  "wall_seconds": 24.16763785504736,
+  "min_final": 32,
+  "max_final": 61,
+  "raw_seconds_scope": "Prediction plus fresh two-pass native RAW DIA-NN search including library export",
+  "discovery_fasta_entries": 95,
+  "discovery_fasta_sha256": "870b79057e7490d18ff4ab8b3f3b47c261b4bc287ae071b5fd796f54fa4ea75c",
+  "fasta_sha256": "7a80eaa5ac7d7bd6b43daaf37011b566848aa1457284e23ad159a7fa3c44b818",
+  "diann_sha256": "8108ea214d96043837f2881f0ca405f049d937b50fe6152b608b7015bf6cd49c"
+}

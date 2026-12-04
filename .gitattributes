@@ -1,0 +1,6 @@
+* text=auto
+*.fasta text eol=lf
+*.sh text eol=lf
+*.gz binary
+*.parquet binary
+*.speclib binary

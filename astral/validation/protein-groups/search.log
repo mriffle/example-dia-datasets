@@ -1,0 +1,263 @@
+
+DIA-NN 2.7.0 Academia  (Data-Independent Acquisition by Neural Networks)
+Compiled on Sep 15 2026 15:30:01
+Current date and time: Fri Dec  4 22:47:47 2026
+Logical CPU cores: 64
+Thread number set to 4
+Output will be filtered at 0.01 FDR
+MBR enabled; .quant files will only be saved to disk during the first pass
+A spectral library will be generated
+Precursor/protein x samples expression level matrices will be saved along with the main report
+DIA-NN will automatically optimise the mass accuracy for the first run of the experiment, use this mode for preliminary analyses only
+
+5 files will be processed
+[0:00] Loading spectral library /tmp/fixture-research/pg-final/astral/140/library.predicted.speclib
+[0:00] Library annotated with sequence database(s): /tmp/fixture-research/pg-final/astral/140/test.fasta
+[0:00] Spectral library loaded: 142 protein isoforms, 154 protein groups and 15215 precursors in 7757 elution groups (targets and decoys).
+[0:00] Loading protein annotations from FASTA /tmp/fixture-research/pg-final/astral/140/test.fasta
+[0:00] Annotating library proteins with information from the FASTA database
+[0:00] Gene names missing for some isoforms
+[0:00] Library contains 141 proteins, and 141 genes
+[0:00] Initialising library
+
+First pass: generating a spectral library from DIA data
+
+[0:00] File #1/5
+[0:00] Loading run /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_000500fg_04.raw
+[0:01] Pre-processing...
+[0:01] 876 MS1 and 35013 MS2 scans in 876 (inferred) and 876 (encoded) cycles, 8419 precursors in range
+[0:01] Calibrating with mass accuracies 25 (MS1), 25 (MS2)
+[0:03] RT window set to 0.74016
+[0:03] Peak width: 2.628
+[0:03] Scan window radius set to 5
+[0:03] Recommended MS1 mass accuracy setting: 2.8 ppm
+[0:05] Optimised mass accuracy: 29 ppm
+[0:05] Main search
+[0:06] Removing low confidence identifications
+[0:06] Removing interfering precursors
+[0:06] Training neural networks on 1985 target and 1472 decoy PSMs
+[0:14] Number of IDs at 0.01 FDR: 620
+[0:14] Calculating protein q-values
+[0:14] Number of genes identified at 1% FDR: 140 (precursor-level), 140 (protein-level) (inference performed using proteotypic peptides only)
+[0:14] Quantification
+[0:14] Quantification information saved to /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_000500fg_04.raw.quant
+
+[0:14] File #2/5
+[0:14] Loading run /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_000500fg_02.raw
+[0:15] Pre-processing...
+[0:15] 876 MS1 and 35021 MS2 scans in 876 (inferred) and 876 (encoded) cycles, 8419 precursors in range
+[0:15] Calibrating with mass accuracies 25 (MS1), 29 (MS2)
+[0:17] RT window set to 0.786906
+[0:17] Recommended MS1 mass accuracy setting: 3 ppm
+[0:18] Main search
+[0:18] Removing low confidence identifications
+[0:18] Removing interfering precursors
+[0:18] Training neural networks on 1921 target and 1527 decoy PSMs
+[0:27] Number of IDs at 0.01 FDR: 604
+[0:27] Calculating protein q-values
+[0:27] Number of genes identified at 1% FDR: 140 (precursor-level), 140 (protein-level) (inference performed using proteotypic peptides only)
+[0:27] Quantification
+[0:27] Quantification information saved to /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_000500fg_02.raw.quant
+
+[0:27] File #3/5
+[0:27] Loading run /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_000500fg_05.raw
+[0:28] Pre-processing...
+[0:28] 876 MS1 and 35015 MS2 scans in 876 (inferred) and 876 (encoded) cycles, 8419 precursors in range
+[0:28] Calibrating with mass accuracies 25 (MS1), 29 (MS2)
+[0:30] RT window set to 0.883748
+[0:30] Recommended MS1 mass accuracy setting: 3 ppm
+[0:30] Main search
+[0:31] Removing low confidence identifications
+[0:31] Removing interfering precursors
+[0:31] Training neural networks on 2129 target and 1630 decoy PSMs
+[0:40] Number of IDs at 0.01 FDR: 631
+[0:40] Calculating protein q-values
+[0:40] Number of genes identified at 1% FDR: 140 (precursor-level), 140 (protein-level) (inference performed using proteotypic peptides only)
+[0:40] Quantification
+[0:40] Quantification information saved to /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_000500fg_05.raw.quant
+
+[0:40] File #4/5
+[0:40] Loading run /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_000500fg_03.raw
+[0:41] Pre-processing...
+[0:41] 876 MS1 and 35012 MS2 scans in 876 (inferred) and 876 (encoded) cycles, 8419 precursors in range
+[0:41] Calibrating with mass accuracies 25 (MS1), 29 (MS2)
+[0:43] RT window set to 0.96841
+[0:43] Recommended MS1 mass accuracy setting: 3 ppm
+[0:43] Main search
+[0:44] Removing low confidence identifications
+[0:44] Removing interfering precursors
+[0:44] Training neural networks on 2305 target and 1842 decoy PSMs
+[0:51] Number of IDs at 0.01 FDR: 645
+[0:51] Calculating protein q-values
+[0:51] Number of genes identified at 1% FDR: 140 (precursor-level), 140 (protein-level) (inference performed using proteotypic peptides only)
+[0:51] Quantification
+[0:51] Quantification information saved to /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_000500fg_03.raw.quant
+
+[0:51] File #5/5
+[0:51] Loading run /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_001000fg_04.raw
+[0:52] Pre-processing...
+[0:52] 876 MS1 and 35019 MS2 scans in 876 (inferred) and 876 (encoded) cycles, 8419 precursors in range
+[0:52] Calibrating with mass accuracies 24 (MS1), 29 (MS2)
+[0:54] RT window set to 0.747616
+[0:54] Recommended MS1 mass accuracy setting: 2.8 ppm
+[0:54] Main search
+[0:55] Removing low confidence identifications
+[0:55] Removing interfering precursors
+[0:55] Training neural networks on 2465 target and 1995 decoy PSMs
+[1:03] Number of IDs at 0.01 FDR: 843
+[1:03] Calculating protein q-values
+[1:03] Number of genes identified at 1% FDR: 140 (precursor-level), 140 (protein-level) (inference performed using proteotypic peptides only)
+[1:03] Quantification
+[1:03] Quantification information saved to /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_001000fg_04.raw.quant
+
+[1:03] Cross-run analysis
+[1:03] Reading quantification information: 5 files
+[1:03] Target precursors at 1% global q-value: 904
+[1:03] Quantifying peptides
+[1:03] Assembling protein groups
+[1:03] Quantifying proteins
+[1:03] Calculating q-values for protein and gene groups
+[1:03] Calculating global q-values for protein and gene groups
+[1:03] Protein groups with global q-value <= 0.01: 140
+[1:03] Compressed report saved to /tmp/fixture-research/pg-final/astral/140/report-first-pass.parquet. Use R 'arrow' or Python 'PyArrow' package to process
+[1:03] Saving precursor levels matrix
+[1:03] Precursor levels matrix (1% precursor and protein group FDR) saved to /tmp/fixture-research/pg-final/astral/140/report-first-pass.pr_matrix.tsv.
+[1:03] Manifest saved to /tmp/fixture-research/pg-final/astral/140/report-first-pass.manifest.txt
+[1:03] Stats report saved to /tmp/fixture-research/pg-final/astral/140/report-first-pass.stats.tsv
+[1:03] Generating spectral library:
+[1:03] 672 target and 19 decoy precursors saved
+WARNING: 506 precursors without any fragments annotated were skipped
+[1:03] Spectral library saved to /tmp/fixture-research/pg-final/astral/140/empirical.parquet
+
+[1:03] Loading spectral library /tmp/fixture-research/pg-final/astral/140/empirical.parquet
+[1:03] Spectral library loaded: 141 protein isoforms, 141 protein groups and 691 precursors in 686 elution groups (targets and decoys).
+[1:03] Loading protein annotations from FASTA /tmp/fixture-research/pg-final/astral/140/test.fasta
+[1:03] Annotating library proteins with information from the FASTA database
+[1:03] Gene names missing for some isoforms
+[1:03] Library contains 141 proteins, and 141 genes
+[1:03] Initialising library
+[1:03] Saving the library to /tmp/fixture-research/pg-final/astral/140/empirical.parquet.skyline.speclib
+
+
+Second pass: using the newly created spectral library to reanalyse the data
+
+[1:03] File #1/5
+[1:03] Loading run /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_000500fg_04.raw
+[1:04] Pre-processing...
+[1:04] 876 MS1 and 35013 MS2 scans in 876 (inferred) and 876 (encoded) cycles, 672 precursors in range
+[1:04] Calibrating with mass accuracies 25 (MS1), 29 (MS2)
+[1:05] RT window set to 0.282442
+[1:05] Recommended MS1 mass accuracy setting: 2.7 ppm
+[1:05] Main search
+[1:05] Removing low confidence identifications
+[1:05] Removing interfering precursors
+[1:05] Training neural networks on 546 target and 520 decoy PSMs
+[1:09] Number of IDs at 0.01 FDR: 432
+[1:09] Calculating protein q-values
+[1:09] Number of genes identified at 1% FDR: 135 (precursor-level), 127 (protein-level) (inference performed using proteotypic peptides only)
+[1:09] Quantification
+
+[1:10] File #2/5
+[1:10] Loading run /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_000500fg_02.raw
+[1:10] Pre-processing...
+[1:11] 876 MS1 and 35021 MS2 scans in 876 (inferred) and 876 (encoded) cycles, 672 precursors in range
+[1:11] Calibrating with mass accuracies 25 (MS1), 29 (MS2)
+[1:11] RT window set to 0.268785
+[1:11] Recommended MS1 mass accuracy setting: 2.3 ppm
+[1:11] Main search
+[1:11] Removing low confidence identifications
+[1:11] Removing interfering precursors
+[1:11] Training neural networks on 550 target and 516 decoy PSMs
+[1:15] Number of IDs at 0.01 FDR: 455
+[1:15] Calculating protein q-values
+[1:15] Number of genes identified at 1% FDR: 132 (precursor-level), 136 (protein-level) (inference performed using proteotypic peptides only)
+[1:15] Quantification
+
+[1:16] File #3/5
+[1:16] Loading run /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_000500fg_05.raw
+[1:16] Pre-processing...
+[1:17] 876 MS1 and 35015 MS2 scans in 876 (inferred) and 876 (encoded) cycles, 672 precursors in range
+[1:17] Calibrating with mass accuracies 25 (MS1), 29 (MS2)
+[1:17] RT window set to 0.245838
+[1:17] Recommended MS1 mass accuracy setting: 2.6 ppm
+[1:17] Main search
+[1:17] Removing low confidence identifications
+[1:17] Removing interfering precursors
+[1:17] Training neural networks on 548 target and 510 decoy PSMs
+[1:21] Number of IDs at 0.01 FDR: 442
+[1:21] Calculating protein q-values
+[1:21] Number of genes identified at 1% FDR: 132 (precursor-level), 137 (protein-level) (inference performed using proteotypic peptides only)
+[1:21] Quantification
+
+[1:22] File #4/5
+[1:22] Loading run /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_000500fg_03.raw
+[1:22] Pre-processing...
+[1:23] 876 MS1 and 35012 MS2 scans in 876 (inferred) and 876 (encoded) cycles, 672 precursors in range
+[1:23] Calibrating with mass accuracies 25 (MS1), 29 (MS2)
+[1:23] RT window set to 0.281943
+[1:23] Recommended MS1 mass accuracy setting: 2.5 ppm
+[1:23] Main search
+[1:23] Removing low confidence identifications
+[1:23] Removing interfering precursors
+[1:23] Training neural networks on 547 target and 527 decoy PSMs
+[1:27] Number of IDs at 0.01 FDR: 461
+[1:27] Calculating protein q-values
+[1:27] Number of genes identified at 1% FDR: 134 (precursor-level), 135 (protein-level) (inference performed using proteotypic peptides only)
+[1:27] Quantification
+
+[1:28] File #5/5
+[1:28] Loading run /tmp/fixture-research/pg-final/astral/140/raw/20250208_AST3_NEO5_SCL-IAH_50ID_FAIMS_10-20_HeLa_001000fg_04.raw
+[1:28] Pre-processing...
+[1:29] 876 MS1 and 35019 MS2 scans in 876 (inferred) and 876 (encoded) cycles, 672 precursors in range
+[1:29] Calibrating with mass accuracies 24 (MS1), 29 (MS2)
+[1:29] RT window set to 0.284479
+[1:29] Recommended MS1 mass accuracy setting: 2.4 ppm
+[1:29] Main search
+[1:29] Removing low confidence identifications
+[1:29] Removing interfering precursors
+[1:29] Training neural networks on 554 target and 533 decoy PSMs
+[1:34] Number of IDs at 0.01 FDR: 523
+[1:34] Calculating protein q-values
+[1:34] Number of genes identified at 1% FDR: 136 (precursor-level), 136 (protein-level) (inference performed using proteotypic peptides only)
+[1:34] Quantification
+
+[1:34] Cross-run analysis
+[1:34] Reading quantification information: 5 files
+[1:34] Target precursors at 1% global q-value: 546
+[1:34] Quantifying peptides
+WARNING: QuantUMS requires 6 or more runs for the optimisation of its hyperparameters to perform best.
+WARNING: insufficient data, training of QuantUMS parameters will be suboptimal. Either analyse a bigger dataset or supply parameters using --quant-params.
+[1:34] Quantification parameters: 0.356094, 0.0217657, 0.0190825, 4.49446, 0.765758, 2.58237, 1.91138, 1.78018, 1.33941, 0.438712, 0.723938, 0.618582, 2.40307, 1.56375, 2.00115, 0.0230713
+[1:34] Quantifying proteins
+[1:34] Calculating q-values for protein and gene groups
+[1:34] Calculating global q-values for protein and gene groups
+[1:34] Protein groups with global q-value <= 0.01: 137
+[1:34] Compressed report saved to /tmp/fixture-research/pg-final/astral/140/report.parquet. Use R 'arrow' or Python 'PyArrow' package to process
+[1:34] Saving precursor levels matrix
+[1:34] Precursor levels matrix (1% precursor and protein group FDR) saved to /tmp/fixture-research/pg-final/astral/140/report.pr_matrix.tsv.
+[1:34] Saving protein group levels matrix
+[1:34] Protein groups matrix saved to /tmp/fixture-research/pg-final/astral/140/report.pg_matrix.tsv.
+[1:34] Saving gene group levels matrix
+[1:34] Gene groups matrix saved to /tmp/fixture-research/pg-final/astral/140/report.gg_matrix.tsv.
+[1:34] Saving unique genes levels matrix
+[1:34] Unique genes matrix saved to /tmp/fixture-research/pg-final/astral/140/report.unique_genes_matrix.tsv.
+[1:34] Manifest saved to /tmp/fixture-research/pg-final/astral/140/report.manifest.txt
+[1:34] Stats report saved to /tmp/fixture-research/pg-final/astral/140/report.stats.tsv
+
+The following warnings or errors (in alphabetic order) were detected at least the indicated number of times:
+WARNING: 506 precursors without any fragments annotated were skipped : 1
+WARNING: QuantUMS requires 6 or more runs for the optimisation of its hyperparameters to perform best. : 1
+WARNING: insufficient data, training of QuantUMS parameters will be suboptimal. Either analyse a bigger dataset or supply parameters using --quant-params. : 1
+Finished
+
+
+Key publications:
+using DIA-NN: Demichev et al, Nature Methods, 2020, https://www.nature.com/articles/s41592-019-0638-x
+using QuantUMS: Grossmann et al, Nature Biotechnology, 2026, https://www.nature.com/articles/s41587-026-03131-2
+analysing PTMs: Steger et al, Nature Communications, 2021, https://www.nature.com/articles/s41467-021-25454-1
+analysing dia-PASEF: Demichev et al, Nature Communications, 2022, https://www.nature.com/articles/s41467-022-31492-0
+analysing Slice-PASEF: Szyrwiel et al, biorxiv, 2025, https://www.biorxiv.org/content/10.1101/2022.10.31.514544v3
+plexDIA / multiplexed DIA: Derks et al, Nature Biotechnology, 2023, https://www.nature.com/articles/s41587-022-01389-w
+CysQuant: Huang et al, Redox Biology, 2023, https://doi.org/10.1016/j.redox.2023.102908
+analysing scanning quadrupole non-TIMS data: Messner et al, Nature Biotechnology, 2021, https://www.nature.com/articles/s41587-021-00860-4
+[1:34] Log saved to /tmp/fixture-research/pg-final/astral/140/report.log.txt

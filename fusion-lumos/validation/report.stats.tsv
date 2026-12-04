@@ -1,0 +1,6 @@
+File.Name	Precursors.Identified	Proteins.Identified	Total.Quantity	MS1.Signal	MS2.Signal	FWHM.Scans	FWHM.RT	Median.Mass.Acc.MS1	Median.Mass.Acc.MS1.Corrected	Median.Mass.Acc.MS2	Median.Mass.Acc.MS2.Corrected	Normalisation.Instability	Median.RT.Prediction.Acc	Average.Peptide.Length	Average.Peptide.Charge	Average.Missed.Tryptic.Cleavages
+/tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E3_1_15min_2.raw	41	0	4.42639e+06	112319127506	26456042554	1.681	0.1	0.290113	0.261253	1.6627	1.51318	0.120654	0.170612	10.756	2.171	0.122
+/tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E4_10_15min_2.raw	94	0	3.75707e+07	81384942621	18553483293	1.721	0.102	0.447734	0.162785	1.20335	0.676166	1	0.0716679	11.149	2.266	0.213
+/tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E4_1_15min_2.raw	34	0	3.84669e+06	90366886384	20031153994	1.752	0.104	0.657885	0.282149	1.36455	1.27997	0.0235502	0.117174	10.417	2.139	0.056
+/tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E5_10_15min_2.raw	99	0	2.93661e+07	84218749241	20414399114	1.775	0.105	0.405771	0.281221	1.69973	0.858091	1	0.0902968	11.3	2.29	0.22
+/tmp/fixture-research/repeat/fusion-lumos/raw/JHU_LM2_PACC_E5_1_15min_2.raw	38	0	2.94811e+06	92604258062	22970419960	1.631	0.097	0.448559	0.454512	1.74501	1.13804	0.0625429	0.158414	10.395	2.132	0.079

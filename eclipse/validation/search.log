@@ -1,0 +1,264 @@
+
+DIA-NN 2.7.0 Academia  (Data-Independent Acquisition by Neural Networks)
+Compiled on Sep 15 2026 15:30:01
+Current date and time: Fri Dec  4 22:42:14 2026
+Logical CPU cores: 64
+Thread number set to 4
+A spectral library will be generated
+MBR enabled; .quant files will only be saved to disk during the first pass
+Precursor/protein x samples expression level matrices will be saved along with the main report
+Output will be filtered at 0.01 FDR
+DIA-NN will automatically optimise the mass accuracy for the first run of the experiment, use this mode for preliminary analyses only
+
+5 files will be processed
+[0:00] Loading spectral library /tmp/fixture-research/repeat/eclipse/library.predicted.speclib
+[0:00] Library annotated with sequence database(s): /mnt/10TBdrive/home/mriffle/work/find-good-small-example-dia-test-sets/eclipse/test.fasta
+[0:00] Spectral library loaded: 13 protein isoforms, 13 protein groups and 2375 precursors in 1210 elution groups (targets and decoys).
+[0:00] Loading protein annotations from FASTA /mnt/10TBdrive/home/mriffle/work/find-good-small-example-dia-test-sets/eclipse/test.fasta
+[0:00] Annotating library proteins with information from the FASTA database
+[0:00] Gene names missing for some isoforms
+[0:00] Library contains 12 proteins, and 12 genes
+[0:00] Initialising library
+
+First pass: generating a spectral library from DIA data
+
+[0:00] File #1/5
+[0:00] Loading run /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_383_102723.raw
+[0:00] Pre-processing...
+[0:01] 521 MS1 and 5210 MS2 scans in 261 (inferred) and 131 (encoded) cycles, 884 precursors in range
+[0:01] Calibrating with mass accuracies 20 (MS1), 25 (MS2)
+[0:01] RT window set to 5.97118
+[0:01] Peak width: 3.11111
+[0:01] Scan window radius set to 6
+[0:01] Recommended MS1 mass accuracy setting: 3 ppm
+[0:01] Optimised mass accuracy: 1.5 ppm
+[0:01] Main search
+[0:01] Removing low confidence identifications
+[0:01] Removing interfering precursors
+[0:01] Number of IDs at 0.01 FDR: 35
+[0:01] Calculating protein q-values
+[0:01] Number of genes identified at 1% FDR: 11 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:01] Quantification
+[0:01] Quantification information saved to /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_383_102723.raw.quant
+
+[0:01] File #2/5
+[0:01] Loading run /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_125_102023.raw
+[0:02] Pre-processing...
+[0:02] 521 MS1 and 5210 MS2 scans in 261 (inferred) and 131 (encoded) cycles, 884 precursors in range
+[0:02] Calibrating with mass accuracies 22 (MS1), 23 (MS2)
+[0:02] RT window set to 4.44492
+[0:02] Recommended MS1 mass accuracy setting: 3 ppm
+[0:02] Main search
+[0:02] Removing low confidence identifications
+[0:02] Removing interfering precursors
+[0:02] Too few confident identifications, neural networks will not be used
+[0:02] Number of IDs at 0.01 FDR: 66
+[0:02] Calculating protein q-values
+[0:02] Number of genes identified at 1% FDR: 11 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:02] Quantification
+[0:02] Quantification information saved to /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_125_102023.raw.quant
+
+[0:02] File #3/5
+[0:02] Loading run /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_223_102323.raw
+[0:03] Pre-processing...
+[0:03] 521 MS1 and 5210 MS2 scans in 261 (inferred) and 131 (encoded) cycles, 884 precursors in range
+[0:03] Calibrating with mass accuracies 20 (MS1), 23 (MS2)
+[0:03] RT window set to 3.1673
+[0:03] Recommended MS1 mass accuracy setting: 4.1 ppm
+[0:03] Main search
+[0:03] Removing low confidence identifications
+[0:03] Removing interfering precursors
+[0:03] Too few confident identifications, neural networks will not be used
+[0:03] Number of IDs at 0.01 FDR: 157
+[0:03] Calculating protein q-values
+[0:03] Number of genes identified at 1% FDR: 11 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:03] Quantification
+[0:03] Quantification information saved to /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_223_102323.raw.quant
+
+[0:03] File #4/5
+[0:03] Loading run /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_181_102223.raw
+[0:04] Pre-processing...
+[0:04] 521 MS1 and 5210 MS2 scans in 261 (inferred) and 131 (encoded) cycles, 884 precursors in range
+[0:04] Calibrating with mass accuracies 20 (MS1), 23 (MS2)
+[0:04] RT window set to 4.40387
+[0:04] Recommended MS1 mass accuracy setting: 2.3 ppm
+[0:04] Main search
+[0:04] Removing low confidence identifications
+[0:04] Removing interfering precursors
+[0:04] Too few confident identifications, neural networks will not be used
+[0:04] Number of IDs at 0.01 FDR: 77
+[0:04] Calculating protein q-values
+[0:04] Number of genes identified at 1% FDR: 11 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:04] Quantification
+[0:04] Quantification information saved to /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_181_102223.raw.quant
+
+[0:04] File #5/5
+[0:04] Loading run /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_262_102423.raw
+[0:05] Pre-processing...
+[0:05] 521 MS1 and 5210 MS2 scans in 261 (inferred) and 131 (encoded) cycles, 884 precursors in range
+[0:05] Calibrating with mass accuracies 20 (MS1), 24 (MS2)
+[0:05] RT window set to 7.3293
+[0:05] Cannot perform MS1 mass calibration, too few confidently identified precursors
+[0:05] Main search
+[0:05] Removing low confidence identifications
+[0:05] Removing interfering precursors
+[0:05] Too few confident identifications, neural networks will not be used
+[0:05] Number of IDs at 0.01 FDR: 45
+[0:05] Calculating protein q-values
+[0:05] Number of genes identified at 1% FDR: 10 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:05] Quantification
+[0:05] Quantification information saved to /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_262_102423.raw.quant
+
+[0:05] Cross-run analysis
+[0:05] Reading quantification information: 5 files
+[0:05] Target precursors at 1% global q-value: 160
+[0:05] Quantifying peptides
+[0:05] Assembling protein groups
+[0:05] Quantifying proteins
+[0:05] Calculating q-values for protein and gene groups
+[0:05] Calculating global q-values for protein and gene groups
+[0:05] Protein groups with global q-value <= 0.01: 0
+[0:05] Protein-level normalisation will not be performed: only 0 confidently-detected proteins, at least 100 required
+[0:05] Compressed report saved to /tmp/fixture-research/repeat/eclipse/report-first-pass.parquet. Use R 'arrow' or Python 'PyArrow' package to process
+[0:05] Saving precursor levels matrix
+[0:05] Precursor levels matrix (1% precursor and protein group FDR) saved to /tmp/fixture-research/repeat/eclipse/report-first-pass.pr_matrix.tsv.
+[0:05] Manifest saved to /tmp/fixture-research/repeat/eclipse/report-first-pass.manifest.txt
+[0:05] Stats report saved to /tmp/fixture-research/repeat/eclipse/report-first-pass.stats.tsv
+[0:05] Generating spectral library:
+[0:05] 141 target and 1 decoy precursors saved
+WARNING: 82 precursors without any fragments annotated were skipped
+[0:05] Spectral library saved to /tmp/fixture-research/repeat/eclipse/empirical.parquet
+
+[0:05] Loading spectral library /tmp/fixture-research/repeat/eclipse/empirical.parquet
+[0:05] Spectral library loaded: 11 protein isoforms, 11 protein groups and 142 precursors in 142 elution groups (targets and decoys).
+[0:05] Loading protein annotations from FASTA /mnt/10TBdrive/home/mriffle/work/find-good-small-example-dia-test-sets/eclipse/test.fasta
+[0:05] Annotating library proteins with information from the FASTA database
+[0:05] Gene names missing for some isoforms
+[0:05] Library contains 11 proteins, and 11 genes
+[0:05] Initialising library
+[0:06] Saving the library to /tmp/fixture-research/repeat/eclipse/empirical.parquet.skyline.speclib
+
+
+Second pass: using the newly created spectral library to reanalyse the data
+
+[0:06] File #1/5
+[0:06] Loading run /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_383_102723.raw
+[0:06] Pre-processing...
+[0:06] 521 MS1 and 5210 MS2 scans in 261 (inferred) and 131 (encoded) cycles, 141 precursors in range
+[0:06] Calibrating with mass accuracies 20 (MS1), 25 (MS2)
+[0:06] RT window set to 5.31522
+[0:06] Recommended MS1 mass accuracy setting: 3.5 ppm
+[0:06] Main search
+[0:06] Removing low confidence identifications
+[0:06] Removing interfering precursors
+[0:06] Too few confident identifications, neural networks will not be used
+[0:06] Number of IDs at 0.01 FDR: 56
+[0:06] Calculating protein q-values
+[0:06] Number of genes identified at 1% FDR: 11 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:06] Quantification
+
+[0:06] File #2/5
+[0:06] Loading run /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_125_102023.raw
+[0:07] Pre-processing...
+[0:07] 521 MS1 and 5210 MS2 scans in 261 (inferred) and 131 (encoded) cycles, 141 precursors in range
+[0:07] Calibrating with mass accuracies 20 (MS1), 23 (MS2)
+[0:07] RT window set to 1.81964
+[0:07] Recommended MS1 mass accuracy setting: 4.2 ppm
+[0:07] Main search
+[0:07] Removing low confidence identifications
+[0:07] Removing interfering precursors
+[0:07] Too few confident identifications, neural networks will not be used
+[0:07] Number of IDs at 0.01 FDR: 86
+[0:07] Calculating protein q-values
+[0:07] Number of genes identified at 1% FDR: 11 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:07] Quantification
+
+[0:07] File #3/5
+[0:07] Loading run /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_223_102323.raw
+[0:08] Pre-processing...
+[0:08] 521 MS1 and 5210 MS2 scans in 261 (inferred) and 131 (encoded) cycles, 141 precursors in range
+[0:08] Calibrating with mass accuracies 20 (MS1), 23 (MS2)
+[0:08] RT window set to 0.847026
+[0:08] Recommended MS1 mass accuracy setting: 3.5 ppm
+[0:08] Main search
+[0:08] Removing low confidence identifications
+[0:08] Removing interfering precursors
+[0:08] Training neural networks on 131 target and 100 decoy PSMs
+[0:09] Number of IDs at 0.01 FDR: 128
+[0:09] Calculating protein q-values
+[0:09] Number of genes identified at 1% FDR: 11 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:09] Quantification
+
+[0:09] File #4/5
+[0:09] Loading run /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_181_102223.raw
+[0:10] Pre-processing...
+[0:10] 521 MS1 and 5210 MS2 scans in 261 (inferred) and 131 (encoded) cycles, 141 precursors in range
+[0:10] Calibrating with mass accuracies 20 (MS1), 23 (MS2)
+[0:10] RT window set to 1.71638
+[0:10] Recommended MS1 mass accuracy setting: 2.8 ppm
+[0:10] Main search
+[0:10] Removing low confidence identifications
+[0:10] Removing interfering precursors
+[0:10] Too few confident identifications, neural networks will not be used
+[0:10] Number of IDs at 0.01 FDR: 85
+[0:10] Calculating protein q-values
+[0:10] Number of genes identified at 1% FDR: 11 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:10] Quantification
+
+[0:10] File #5/5
+[0:10] Loading run /tmp/fixture-research/repeat/eclipse/raw/Evosep_JMC3_262_102423.raw
+[0:11] Pre-processing...
+[0:11] 521 MS1 and 5210 MS2 scans in 261 (inferred) and 131 (encoded) cycles, 141 precursors in range
+[0:11] Calibrating with mass accuracies 20 (MS1), 23 (MS2)
+[0:11] RT window set to 4.14903
+[0:11] Cannot perform MS1 mass calibration, too few confidently identified precursors
+[0:11] Main search
+[0:11] Removing low confidence identifications
+[0:11] Removing interfering precursors
+[0:11] Too few confident identifications, neural networks will not be used
+[0:11] Number of IDs at 0.01 FDR: 52
+[0:11] Calculating protein q-values
+[0:11] Number of genes identified at 1% FDR: 11 (precursor-level), 0 (protein-level) (inference performed using proteotypic peptides only)
+[0:11] Quantification
+
+[0:11] Cross-run analysis
+[0:11] Reading quantification information: 5 files
+[0:11] Target precursors at 1% global q-value: 138
+[0:11] Quantifying peptides
+WARNING: QuantUMS requires 6 or more runs for the optimisation of its hyperparameters to perform best.
+WARNING: insufficient data, training of QuantUMS parameters will be suboptimal. Either analyse a bigger dataset or supply parameters using --quant-params.
+[0:11] Quantification parameters: 0.186865, 0.0532247, 0.0218793, 0.0103228, 0.0113473, 0.0108755, 0.0563836, 0.0453172, 0.0293317, 0.0922156, 0.044543, 0.0356717, 0.301031, 0.0509262, 0.0579742, 0.0095417
+[0:11] Quantifying proteins
+[0:11] Calculating q-values for protein and gene groups
+[0:11] Calculating global q-values for protein and gene groups
+[0:11] Protein groups with global q-value <= 0.01: 0
+[0:11] Protein-level normalisation will not be performed: only 0 confidently-detected proteins, at least 100 required
+[0:11] Compressed report saved to /tmp/fixture-research/repeat/eclipse/report.parquet. Use R 'arrow' or Python 'PyArrow' package to process
+[0:11] Saving precursor levels matrix
+[0:11] Precursor levels matrix (1% precursor and protein group FDR) saved to /tmp/fixture-research/repeat/eclipse/report.pr_matrix.tsv.
+[0:11] Saving protein group levels matrix
+[0:11] Protein groups matrix saved to /tmp/fixture-research/repeat/eclipse/report.pg_matrix.tsv.
+[0:11] Saving gene group levels matrix
+[0:11] Gene groups matrix saved to /tmp/fixture-research/repeat/eclipse/report.gg_matrix.tsv.
+[0:11] Saving unique genes levels matrix
+[0:11] Unique genes matrix saved to /tmp/fixture-research/repeat/eclipse/report.unique_genes_matrix.tsv.
+[0:11] Manifest saved to /tmp/fixture-research/repeat/eclipse/report.manifest.txt
+[0:11] Stats report saved to /tmp/fixture-research/repeat/eclipse/report.stats.tsv
+
+The following warnings or errors (in alphabetic order) were detected at least the indicated number of times:
+WARNING: 82 precursors without any fragments annotated were skipped : 1
+WARNING: QuantUMS requires 6 or more runs for the optimisation of its hyperparameters to perform best. : 1
+WARNING: insufficient data, training of QuantUMS parameters will be suboptimal. Either analyse a bigger dataset or supply parameters using --quant-params. : 1
+Finished
+
+
+Key publications:
+using DIA-NN: Demichev et al, Nature Methods, 2020, https://www.nature.com/articles/s41592-019-0638-x
+using QuantUMS: Grossmann et al, Nature Biotechnology, 2026, https://www.nature.com/articles/s41587-026-03131-2
+analysing PTMs: Steger et al, Nature Communications, 2021, https://www.nature.com/articles/s41467-021-25454-1
+analysing dia-PASEF: Demichev et al, Nature Communications, 2022, https://www.nature.com/articles/s41467-022-31492-0
+analysing Slice-PASEF: Szyrwiel et al, biorxiv, 2025, https://www.biorxiv.org/content/10.1101/2022.10.31.514544v3
+plexDIA / multiplexed DIA: Derks et al, Nature Biotechnology, 2023, https://www.nature.com/articles/s41587-022-01389-w
+CysQuant: Huang et al, Redox Biology, 2023, https://doi.org/10.1016/j.redox.2023.102908
+analysing scanning quadrupole non-TIMS data: Messner et al, Nature Biotechnology, 2021, https://www.nature.com/articles/s41587-021-00860-4
+[0:11] Log saved to /tmp/fixture-research/repeat/eclipse/report.log.txt

@@ -1,0 +1,45 @@
+
+DIA-NN 2.7.0 Academia  (Data-Independent Acquisition by Neural Networks)
+Compiled on Sep 15 2026 15:30:01
+Current date and time: Fri Dec  4 22:42:27 2026
+Logical CPU cores: 64
+Thread number set to 4
+Deep learning will be used to generate a new in silico spectral library from peptides provided
+A spectral library will be generated
+DIA-NN will carry out FASTA digest for in silico lib generation
+In silico digest will involve cuts at K*,R*
+But excluding cuts at *P
+Cysteine carbamidomethylation enabled as a fixed modification
+Maximum number of missed cleavages set to 1
+Min peptide length set to 8
+Max peptide length set to 30
+Min precursor charge set to 2
+Max precursor charge set to 3
+
+0 files will be processed
+[0:00] Loading FASTA /mnt/10TBdrive/home/mriffle/work/find-good-small-example-dia-test-sets/astral/test.fasta
+[0:00] Processing FASTA
+[0:00] Assembling elution groups
+[0:00] 1236 precursors generated
+[0:00] Gene names missing for some isoforms
+[0:00] Library contains 9 proteins, and 9 genes
+[0:00] Encoding peptides for spectra and RTs prediction
+[0:00] Predicting spectra and IMs
+[0:00] Predicting RTs
+[0:00] Decoding predicted spectra and IMs
+[0:00] Decoding RTs
+[0:00] Saving the library to /tmp/fixture-research/repeat/astral/library.predicted.speclib
+[0:00] Initialising library
+Finished
+
+
+Key publications:
+using DIA-NN: Demichev et al, Nature Methods, 2020, https://www.nature.com/articles/s41592-019-0638-x
+using QuantUMS: Grossmann et al, Nature Biotechnology, 2026, https://www.nature.com/articles/s41587-026-03131-2
+analysing PTMs: Steger et al, Nature Communications, 2021, https://www.nature.com/articles/s41467-021-25454-1
+analysing dia-PASEF: Demichev et al, Nature Communications, 2022, https://www.nature.com/articles/s41467-022-31492-0
+analysing Slice-PASEF: Szyrwiel et al, biorxiv, 2025, https://www.biorxiv.org/content/10.1101/2022.10.31.514544v3
+plexDIA / multiplexed DIA: Derks et al, Nature Biotechnology, 2023, https://www.nature.com/articles/s41587-022-01389-w
+CysQuant: Huang et al, Redox Biology, 2023, https://doi.org/10.1016/j.redox.2023.102908
+analysing scanning quadrupole non-TIMS data: Messner et al, Nature Biotechnology, 2021, https://www.nature.com/articles/s41587-021-00860-4
+[0:01] Log saved to /tmp/fixture-research/repeat/astral/library.log.txt

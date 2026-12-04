@@ -1,0 +1,10 @@
+{
+  "fasta_positive_entries": 140,
+  "expected_absent": 2,
+  "fasta_sha256": "215762f179b21595795b0febef089e4de18aa494752947ed0eb908ea6cf3a1aa",
+  "discovery_entries": 620,
+  "matrix_rows": 130,
+  "min_populated_groups_per_run": 25,
+  "max_populated_groups_per_run": 122,
+  "wall_seconds": 56.99234177288599
+}

@@ -1,0 +1,35 @@
+repository	accession	screen_five_bytes	review_note
+PRIDE	PXD078860	147849216	Selected. Ranked exact RAW bytes after joining the deposited mouse and human protein matrices. Skipped smaller files with empty columns.
+PRIDE	PXD076477	166723584	Five small direct-infusion RAWs each encoded one DIA cycle. All five yielded zero DIA-NN IDs in the 95-human-protein pilot.
+PRIDE	PXD071075	228589568	Alternative. Five smallest RAWs had 75 to 170 quantified groups in the study matrix. Larger than the chosen Eclipse set.
+PRIDE	PXD075200	2879488	Targeted fragmentation of synthetic peptides.
+PRIDE	PXD070599	653262848	Selected. Four zero-load HeLa injections precede the smallest loaded runs. Exact source SHA-1, RAW model and study methods table verified.
+PRIDE	PXD069335	3517440	The sub-megabyte files are static spray FAIMS CV scans of calibrants. The HeLa/low-input proteomic acquisitions are much larger.
+PRIDE	PXD070072	350059520	Small Astral files include maintenance flushes and runs identified as Blanc.
+PRIDE	PXD070049	686817280	Alternative. Five smallest eligible Astral DIA runs are 250-pg E. coli digest, three 5-min and two 15-min gradients. Passed two-pass DIA-NN with seven targets and two controls.
+PRIDE	PXD066881	141557760	Top-down light-chain measurements.
+PRIDE	PXD063526	45508197	Antibody intact/reduced mass measurements and DDA.
+PRIDE	PXD061608	171966464	Selected. All five emitter-20 HeLa injections were the five smallest RAWs.
+PRIDE	PXD061547	143654912	Local reads of the smallest FLAG/IP series show only two inferred cycles and a DDA warning, contrary to the community SDRF. Up to five IDs in the pilot; one RAW had zero.
+PRIDE	PXD061135	218103808	The smallest files are EXPL5 acquisitions on an Exploris 480, including a zero-load control. The study-level instrument field is misleading.
+PRIDE	PXD060919	331350016	Bone collagen library, HCD/ETD search with hydroxylation. No confirmed five-run conventional DIA subset.
+PRIDE	PXD056690	189792256	Small files are intact mass measurements of glycomodules.
+PRIDE	PXD049412	486539264	Mixed Exploris/Astral deposition. The small E0 group is from the Exploris. Named 250-pg Astral1 acquisitions start around 476 MB.
+PRIDE	PXD047864	81788928	The smallest files belong to the targeted assay. The study includes Skyline PRM exports.
+PRIDE	PXD046596	17136843	Two smallest RAWs could not be read by the Thermo metadata reader. Another ended after 0.52 min. The ordinary intact runs are much larger.
+PRIDE	PXD045032	132120576	The small files are PRM. The shotgun method is DD-MS2.
+PRIDE	PXD038619	32400996	Targeted middle-down antibody analysis.
+PRIDE	PXD039606	398458880	Crosslinking MS study.
+PRIDE	PXD033978	5662309	Intact native serum proteoform measurements.
+PRIDE	PXD035084	336592896	Scheduled PRM.
+PRIDE	PXD025294	132434886	Small files labelled scheduled PRM.
+PRIDE	PXD024019	154742105	Small files labelled PRM.
+PRIDE	PXD020644	163674618	Targeted assay.
+PRIDE	PXD016662	210501296	Conventional LC alternative. Five 5-ng HeLa FAIMS-DIA runs, 5.5-min acquisition. All five passed a two-pass search with four targets and two controls.
+PRIDE	PXD013705	105613980	Repository experiment type SRM/MRM. Collagen-marker assay.
+PRIDE	PXD068474	371195904	Top-10 data-dependent method.
+PRIDE	PXD054005	116573200	HDX experiment rather than a tryptic shotgun DIA series.
+MassIVE	MSV000085156	69851364	Pilot of five small MCF7 flow-injection RAWs gave zero DIA-NN IDs per run. The method omits MS1.
+MassIVE	MSV000088274	412596288	Selected. Five smallest RAWs in the deposited raw directory. Confirmed Lumos in all five headers.
+MassIVE	MSV000092429	97643738	Smallest mESC RAW unreadable; next two lasted 3.26 and 5.00 min versus 18 min for regular acquisitions. Excluded incomplete injections and GPF.
+MassIVE	MSV000102179	559526774	The 109-MB BN-PAGE RAW has Q Exactive Plus Orbitrap in the vendor header. The project also includes an Astral.
